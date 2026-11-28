@@ -1,6 +1,318 @@
 {
-  "generated_at": "2026-11-27T21:34:42.152912+00:00",
+  "generated_at": "2026-11-28T20:29:40.847597+00:00",
   "results": [
+    {
+      "url": "https://www.homes.com/property/439-w-park-ave-state-college-pa/pvy11kv0zp0b1",
+      "source": "homes.com",
+      "title": "439 W Park Ave, State College, PA 16803",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 875000,
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 2282,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "State College",
+      "state": "PA",
+      "zip": "16803",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/246-magnolia-ln-state-college-pa/ntqyw38z8jqlq",
+      "source": "homes.com",
+      "title": "246 Magnolia Ln, State College, PA 16803 | Homes.com",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 429990,
+      "beds": 3,
+      "baths": 3.5,
+      "sqft": 2477,
+      "units": null,
+      "property_type": null,
+      "town": "State College",
+      "state": "PA",
+      "zip": "16803",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/19543-e-1st-place-tulsa-ok/0w4d387trnjed",
+      "source": "homes.com",
+      "title": "19543 E 1st Place, Tulsa, OK 74108",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 180000,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 878,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Tulsa",
+      "state": "OK",
+      "zip": "74108",
+      "condition_evidence": "Fully renovated",
+      "seller_finance_evidence": "Owner financing"
+    },
+    {
+      "url": "https://www.homes.com/property/4729-s-waco-ave-tulsa-ok/qkjnn9kewp6bk",
+      "source": "homes.com",
+      "title": "4729 S Waco Ave, Tulsa, OK 74107",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 83033,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1160,
+      "units": null,
+      "property_type": null,
+      "town": "Tulsa",
+      "state": "OK",
+      "zip": "74107",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/1721-e-12th-st-okmulgee-ok/zn0jqhjr18hyv",
+      "source": "homes.com",
+      "title": "1721 E 12th St, Okmulgee, OK 74447",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 76500,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1020,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Okmulgee",
+      "state": "OK",
+      "zip": "74447",
+      "condition_evidence": "move in ready",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/1705-e-11th-st-okmulgee-ok/xezyp8q1ls9vw",
+      "source": "homes.com",
+      "title": "1705 E 11th St, Okmulgee, OK 74447",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 51500,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1347,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Okmulgee",
+      "state": "OK",
+      "zip": "74447",
+      "condition_evidence": "Completely remodeled",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/1814-nw-lindy-ave-lawton-ok/3ld1zrn9sgr0r",
+      "source": "homes.com",
+      "title": "1814 NW Lindy Ave, Lawton, OK 73507",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 49900,
+      "beds": 2,
+      "baths": 1.5,
+      "sqft": 1200,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Lawton",
+      "state": "OK",
+      "zip": "73507",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/south-slope-tulsa-ok/mtwyze38blb5d",
+      "source": "homes.com",
+      "title": "Mtwyze38blb5d",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": null,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": null,
+      "state": null,
+      "zip": null,
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/3204-pondridge-rd-chickasha-ok/j6v4p1j1k2s5q",
+      "source": "homes.com",
+      "title": "3204 Pondridge Rd, Chickasha, OK 73018",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 194900,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1628,
+      "units": null,
+      "property_type": null,
+      "town": "Chickasha",
+      "state": "OK",
+      "zip": "73018",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/3142-e-26th-place-tulsa-ok/d44ld4wcdms6e",
+      "source": "homes.com",
+      "title": "3142 E 26th Place, Tulsa, OK 74114 | Homes.com",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 985000,
+      "beds": 4,
+      "baths": 4.5,
+      "sqft": 1276,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Tulsa",
+      "state": "OK",
+      "zip": "74114",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/114385-forest-cir-eufaula-ok/0b43pdn8hhpr8",
+      "source": "homes.com",
+      "title": "114385 Forest Cir, Eufaula, OK 74432",
+      "markets": [
+        "affordable-tulsa"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 134900,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1036,
+      "units": null,
+      "property_type": null,
+      "town": "Eufaula",
+      "state": "OK",
+      "zip": "74432",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Easton/123-N-2nd-St-18042/home/59197140",
+      "source": "redfin.com",
+      "title": "123 N 2nd St, Easton, PA 18042 | MLS# 779175 | Redfin",
+      "markets": [
+        "easton"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": null,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": 19,
+      "property_type": "multifamily",
+      "town": "Easton",
+      "state": "PA",
+      "zip": "18042",
+      "condition_evidence": "turnkey",
+      "seller_finance_evidence": null
+    },
     {
       "url": "https://www.redfin.com/OR/Corvallis/815-NE-Woodcrest-Ave-97330/home/25901117",
       "source": "redfin.com",
@@ -10,7 +322,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -24,7 +336,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97330",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/1020-SW-E-Ave-97333/home/25922942",
@@ -35,7 +349,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -49,7 +363,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/620-NW-19th-St-97330/home/25920175",
@@ -60,7 +376,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -74,7 +390,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97330",
-      "condition_evidence": "turnkey"
+      "condition_evidence": "turnkey",
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/1072-SW-E-Ave-97333/home/25904724",
@@ -85,7 +403,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Off market jun 2018 for $452K",
@@ -99,7 +417,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/1174-SW-Sylvia-St-97333/home/144335353",
@@ -110,7 +430,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -124,7 +444,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/4475-SE-3rd-St-97333/home/25922232",
@@ -135,7 +457,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -149,7 +471,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/204-NW-27th-St-97330/home/25894915",
@@ -160,7 +484,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -174,7 +498,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97330",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/4850-SW-West-Hills-Rd-97333/home/25904073",
@@ -185,7 +511,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -199,7 +525,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/811-SW-Jefferson-Ave-97333/home/203177161",
@@ -210,7 +538,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -224,7 +552,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/404-SW-9th-St-97333/home/25903938",
@@ -235,7 +565,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -249,7 +579,9 @@
       "town": "Corvallis",
       "state": "OR",
       "zip": "97333",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/1127-S-Minnesota-Dr-67211/home/121730600",
@@ -260,7 +592,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -274,7 +606,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67211",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/3128-S-Davidson-St-67210/home/120086092",
@@ -285,7 +619,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -299,7 +633,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67210",
-      "condition_evidence": "MOVE-IN READY"
+      "condition_evidence": "MOVE-IN READY",
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/2726-N-Spruce-St-67219/home/121011150",
@@ -310,7 +646,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -324,7 +660,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67219",
-      "condition_evidence": "move in ready"
+      "condition_evidence": "move in ready",
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.realtor.com/realestateandhomes-detail/1131-S-Apache-Dr_Wichita_KS_67207_M80127-21527",
@@ -335,7 +673,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -349,7 +687,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67207",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/1652-S-Ellis-St-67211/home/120547371",
@@ -360,7 +700,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -374,7 +714,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67211",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/1413-S-Ellis-St-67211/home/120703785",
@@ -385,7 +727,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -399,7 +741,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67211",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/4575-S-Walnut-Ave-67217/home/120175596",
@@ -410,7 +754,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "Contingent",
@@ -424,7 +768,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67217",
-      "condition_evidence": "Move In Ready"
+      "condition_evidence": "Move In Ready",
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/1517-S-Greenwood-Ave-67211/home/121422291",
@@ -435,7 +781,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -449,7 +795,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67211",
-      "condition_evidence": "fully renovated"
+      "condition_evidence": "fully renovated",
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/2522-E-Audrey-St-67219/home/122340308",
@@ -460,7 +808,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -474,7 +822,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67219",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/1755-S-Wichita-St-67213/home/121409398",
@@ -485,7 +835,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "Pending",
@@ -499,7 +849,9 @@
       "town": "Wichita",
       "state": "KS",
       "zip": "67213",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/223-brink-rd-saylorsburg-pa/v0f1w10le30nq?l=0v6c5tz0tywtd%2F",
@@ -510,7 +862,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
@@ -524,7 +876,9 @@
       "town": "Saylorsburg",
       "state": "PA",
       "zip": "18353",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/122-royal-dr-park-ridge-nj/93r9j39hn1zmq",
@@ -534,12 +888,12 @@
         "bedminster"
       ],
       "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 850000,
       "beds": 4,
       "baths": 3,
@@ -550,8 +904,7 @@
       "state": "NJ",
       "zip": "07656",
       "condition_evidence": "move-in ready",
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/7-tamari-ct-randolph-nj/838m3v97y3ms4",
@@ -561,12 +914,12 @@
         "bedminster"
       ],
       "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 1195000,
       "beds": 5,
       "baths": 4.5,
@@ -577,8 +930,7 @@
       "state": "NJ",
       "zip": "07869",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/856-858-degraw-ave-newark-nj/3qeyb6nhjz7yw",
@@ -588,12 +940,12 @@
         "bedminster"
       ],
       "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 499900,
       "beds": 3,
       "baths": 1,
@@ -604,8 +956,7 @@
       "state": "NJ",
       "zip": "07104",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/1139-summit-ln-mountainside-nj/ktr062ge00kq1",
@@ -615,12 +966,12 @@
         "bedminster"
       ],
       "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 779000,
       "beds": 3,
       "baths": 2,
@@ -631,8 +982,33 @@
       "state": "NJ",
       "zip": "07092",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Easton/506-W-Berwick-St-18042/home/76756500",
+      "source": "redfin.com",
+      "title": "506 W Berwick St, Easton, PA 18042 | MLS# 784283 | Redfin",
+      "markets": [
+        "easton"
+      ],
+      "first_seen": "2026-11-26T21:51:27.504701+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 850000,
+      "beds": 8,
+      "baths": 4,
+      "sqft": 3816,
+      "units": null,
+      "property_type": null,
+      "town": "Easton",
+      "state": "PA",
+      "zip": "18042",
+      "condition_evidence": "fully renovated",
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/2410-water-valley-way-knoxville-tn/9h3fdeq9dw1fv",
@@ -905,31 +1281,30 @@
       "not_searched_this_run": true
     },
     {
-      "url": "https://www.redfin.com/PA/Easton/506-W-Berwick-St-18042/home/76756500",
-      "source": "redfin.com",
-      "title": "506 W Berwick St, Easton, PA 18042 | MLS# 784283 | Redfin",
+      "url": "https://www.homes.com/property/803-n-18th-st-west-memphis-ar/kxkmx2tr9cxb9",
+      "source": "homes.com",
+      "title": "803 N 18th St, West Memphis, AR 72301 | Homes.com",
       "markets": [
-        "easton"
+        "affordable-tulsa"
       ],
-      "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
-      "price": 850000,
-      "beds": 8,
-      "baths": 4,
-      "sqft": 3816,
-      "units": null,
-      "property_type": null,
-      "town": "Easton",
-      "state": "PA",
-      "zip": "18042",
-      "condition_evidence": "fully renovated",
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "first_seen": "2026-11-26T21:09:24.451646+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 99500,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 816,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "West Memphis",
+      "state": "AR",
+      "zip": "72301",
+      "condition_evidence": "move-in ready",
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/1917-marine-st-south-bend-in/fp6ezn7y9mxqg",
@@ -1171,33 +1546,6 @@
       "state": "IN",
       "zip": "46902",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/803-n-18th-st-west-memphis-ar/kxkmx2tr9cxb9",
-      "source": "homes.com",
-      "title": "803 N 18th St, West Memphis, AR 72301 | Homes.com",
-      "markets": [
-        "affordable-south-bend"
-      ],
-      "first_seen": "2026-11-26T21:09:24.451646+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
-      "price": 99500,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 816,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "West Memphis",
-      "state": "AR",
-      "zip": "72301",
-      "condition_evidence": "move-in ready",
       "search_excluded": false,
       "not_searched_this_run": true
     },
@@ -8223,6 +8571,32 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/770-oneida-heights-huntingdon-pa/bx7krpvfvfbzg",
+      "source": "homes.com",
+      "title": "770 Oneida Heights, Huntingdon, PA 16652",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-11-22T11:10:13.622490+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "sold",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "SOLD SEP 3, 2024",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 300000,
+      "beds": 10,
+      "baths": 6,
+      "sqft": 8538,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Huntingdon",
+      "state": "PA",
+      "zip": "16652",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.redfin.com/PA/Pottsville/219-N-3rd-St-17901/home/196197558",
       "source": "redfin.com",
       "title": "219-221 N 3rd St, Pottsville, PA 17901 | MLS# PASK2029270 | Redfin",
@@ -8377,32 +8751,6 @@
       "town": "Orwigsburg",
       "state": "PA",
       "zip": "17961",
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/770-oneida-heights-huntingdon-pa/bx7krpvfvfbzg",
-      "source": "homes.com",
-      "title": "770 Oneida Heights, Huntingdon, PA 16652",
-      "markets": [
-        "college-indiana-pa"
-      ],
-      "first_seen": "2026-11-22T11:10:13.622490+00:00",
-      "last_seen": "2026-11-22T11:10:13.622490+00:00",
-      "observed_this_run": false,
-      "listing_status": "sold",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "SOLD SEP 3, 2024",
-      "facts_observed_at": "2026-11-22T11:10:13.622490+00:00",
-      "price": 300000,
-      "beds": 10,
-      "baths": 6,
-      "sqft": 8538,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Huntingdon",
-      "state": "PA",
-      "zip": "16652",
       "search_excluded": false,
       "not_searched_this_run": true
     },
@@ -10131,7 +10479,7 @@
       ],
       "first_seen": "2026-11-22T10:21:19.011861+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -10145,7 +10493,9 @@
       "town": "Williamstown",
       "state": "NJ",
       "zip": "08094",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/95-10-104th-st-jamaica-ny/mhr6sxy8hptee",
@@ -11490,12 +11840,12 @@
         "bedminster"
       ],
       "first_seen": "2026-11-21T19:42:16.026454+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 549900,
       "beds": 2,
       "baths": 2,
@@ -11506,8 +11856,7 @@
       "state": "NJ",
       "zip": "07981",
       "condition_evidence": "Turnkey",
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Easton/2155-Morgan-Hill-Rd-18042/home/76761739",
@@ -11517,12 +11866,12 @@
         "easton"
       ],
       "first_seen": "2026-11-21T19:42:16.026454+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": null,
       "beds": 4,
       "baths": 2,
@@ -11533,8 +11882,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Lehighton/320-N-1st-St-18235/home/119110975",
@@ -12507,7 +12855,7 @@
       ],
       "first_seen": "2026-11-19T20:55:07.236351+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -12521,7 +12869,9 @@
       "town": "Bridgewater",
       "state": "NJ",
       "zip": "08807",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OH/Cincinnati/1118-Seton-Ave-45205/home/76098622",
@@ -12739,12 +13089,12 @@
         "easton"
       ],
       "first_seen": "2026-11-18T20:51:07.082130+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 245000,
       "beds": 4,
       "baths": 2,
@@ -12755,8 +13105,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": "Owner financing"
     },
     {
       "url": "https://www.redfin.com/PA/Allentown/1334-W-Turner-St-18102/home/69115447",
@@ -13105,7 +13454,7 @@
       ],
       "first_seen": "2026-11-16T22:27:27.290014+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -13119,7 +13468,9 @@
       "town": "Bridgeton",
       "state": "NJ",
       "zip": "08302",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Easton/263-W-Lincoln-St-18042/home/76747936",
@@ -13234,7 +13585,7 @@
       ],
       "first_seen": "2026-11-13T19:58:08.488646+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING",
@@ -13248,7 +13599,9 @@
       "town": "MacUngie",
       "state": "PA",
       "zip": "18062",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/2845-e-6th-ave-columbus-oh/nw1rnjve11nts",
@@ -13310,12 +13663,12 @@
         "easton"
       ],
       "first_seen": "2026-11-12T20:20:04.454730+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 310000,
       "beds": 3,
       "baths": 2,
@@ -13326,8 +13679,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Easton/1434-Butler-St-18042/home/59197220",
@@ -13337,12 +13689,12 @@
         "easton"
       ],
       "first_seen": "2026-11-12T20:20:04.454730+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 299900,
       "beds": 3,
       "baths": 2,
@@ -13353,8 +13705,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/26-mount-washington-dr-clifton-nj/x6hrfbj08ywvt",
@@ -13721,6 +14072,58 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/600-650-656-airport-dr-mifflintown-pa/ddwclw7f08fgg?l=9qzfce6yhdl1q",
+      "source": "homes.com",
+      "title": "600, 650, 656 Airport Dr, Mifflintown, PA 17059",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-11-11T19:49:13.508525+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 3750000,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 11340,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Mifflintown",
+      "state": "PA",
+      "zip": "17059",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/2844-Norton-Ave_Easton_PA_18045_M95376-07639",
+      "source": "realtor.com",
+      "title": "2844 Norton Ave, Easton, PA 18045 | Realtor.com\u00ae",
+      "markets": [
+        "easton"
+      ],
+      "first_seen": "2026-11-11T19:49:13.508525+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 499900,
+      "beds": 4,
+      "baths": 2.5,
+      "sqft": 1710,
+      "units": null,
+      "property_type": "multifamily",
+      "town": "Easton",
+      "state": "PA",
+      "zip": "18045",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.redfin.com/NJ/Palisades-Park/441-Hillcrest-Pl-07650/home/35817569",
       "source": "redfin.com",
       "title": "441 Hillcrest Pl, Palisades Park, NJ 07650 | MLS# 26002031 | Redfin",
@@ -13729,7 +14132,7 @@
       ],
       "first_seen": "2026-11-11T19:49:13.508525+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -13743,7 +14146,9 @@
       "town": "Palisades Park",
       "state": "NJ",
       "zip": "07650",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/Bedminster/20-Preston-Ter-07921/home/37683933",
@@ -13754,7 +14159,7 @@
       ],
       "first_seen": "2026-11-11T19:49:13.508525+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -13768,32 +14173,9 @@
       "town": "Bedminster",
       "state": "NJ",
       "zip": "07921",
-      "condition_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/600-650-656-airport-dr-mifflintown-pa/ddwclw7f08fgg?l=9qzfce6yhdl1q",
-      "source": "homes.com",
-      "title": "600, 650, 656 Airport Dr, Mifflintown, PA 17059",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-11-11T19:49:13.508525+00:00",
-      "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-11-27T21:34:42.152912+00:00",
-      "price": 3750000,
-      "beds": 3,
-      "baths": 3,
-      "sqft": 11340,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Mifflintown",
-      "state": "PA",
-      "zip": "17059",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/660-wildenberg-rd-union-dale-pa/0k0em5jkj3kz9",
@@ -13804,7 +14186,7 @@
       ],
       "first_seen": "2026-11-11T19:49:13.508525+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -13818,34 +14200,9 @@
       "town": "Clifford Township",
       "state": "PA",
       "zip": "18470",
-      "condition_evidence": null
-    },
-    {
-      "url": "https://www.realtor.com/realestateandhomes-detail/2844-Norton-Ave_Easton_PA_18045_M95376-07639",
-      "source": "realtor.com",
-      "title": "2844 Norton Ave, Easton, PA 18045 | Realtor.com\u00ae",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-11-11T19:49:13.508525+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
-      "price": 499900,
-      "beds": 4,
-      "baths": 2.5,
-      "sqft": 1710,
-      "units": null,
-      "property_type": "multifamily",
-      "town": "Easton",
-      "state": "PA",
-      "zip": "18045",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/PA/Allentown/1401-W-Pennsylvania-St-18102/home/59197471",
@@ -14479,12 +14836,12 @@
         "easton"
       ],
       "first_seen": "2026-11-10T19:57:07.816252+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 497000,
       "beds": 4,
       "baths": 2,
@@ -14495,8 +14852,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/NC/Charlotte/8051-S-Way-Rd-28215/home/43939584",
@@ -15019,6 +15375,32 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/502-e-cumberland-st-lebanon-pa/qbejzy1mctq3p",
+      "source": "homes.com",
+      "title": "502 E Cumberland St, Lebanon, PA 17042 | Homes.com",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-27T16:49:40.150973+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 259000,
+      "beds": null,
+      "baths": 2,
+      "sqft": 1428,
+      "units": 4,
+      "property_type": "multifamily",
+      "town": "Lebanon",
+      "state": "PA",
+      "zip": "17042",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/683-ferry-st-easton-pa/97gcdkexg6gdz",
       "source": "homes.com",
       "title": "683 Ferry St, Easton, PA 18042",
@@ -15027,7 +15409,7 @@
       ],
       "first_seen": "2026-10-27T16:49:40.150973+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -15041,7 +15423,9 @@
       "town": "Easton",
       "state": "PA",
       "zip": "18042",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/722-northampton-st-easton-pa/11hl121d4j5tp",
@@ -15052,7 +15436,7 @@
       ],
       "first_seen": "2026-10-27T16:49:40.150973+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "sold",
       "status_basis": "Exa indexed text",
       "status_evidence": "SOLD MAR 5, 2025",
@@ -15066,7 +15450,9 @@
       "town": "Easton",
       "state": "PA",
       "zip": "18042",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/2-n-2nd-st-coplay-pa/v3dbjmmw5w35y",
@@ -15077,7 +15463,7 @@
       ],
       "first_seen": "2026-10-27T16:49:40.150973+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -15091,7 +15477,9 @@
       "town": "Coplay",
       "state": "PA",
       "zip": "18037",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/4150-marion-place-emmaus-pa/ptb78cwxsys7g",
@@ -15116,33 +15504,6 @@
       "town": "Emmaus",
       "state": "PA",
       "zip": "18049",
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.homes.com/property/502-e-cumberland-st-lebanon-pa/qbejzy1mctq3p",
-      "source": "homes.com",
-      "title": "502 E Cumberland St, Lebanon, PA 17042 | Homes.com",
-      "markets": [
-        "easton",
-        "central-pa-york"
-      ],
-      "first_seen": "2026-10-27T16:49:40.150973+00:00",
-      "last_seen": "2026-11-25T21:56:24.112454+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-11-25T21:56:24.112454+00:00",
-      "price": 259000,
-      "beds": null,
-      "baths": 2,
-      "sqft": 1428,
-      "units": 4,
-      "property_type": "multifamily",
-      "town": "Lebanon",
-      "state": "PA",
-      "zip": "17042",
       "search_excluded": true,
       "not_searched_this_run": false
     },
@@ -15335,15 +15696,15 @@
       "source": "homes.com",
       "title": "429 Rohrerstown Rd, Lancaster, PA 17603",
       "markets": [
-        "easton"
+        "college-state-college"
       ],
       "first_seen": "2026-10-26T17:34:55.665527+00:00",
-      "last_seen": "2026-11-27T21:34:42.152912+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
       "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-11-27T21:34:42.152912+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 399900,
       "beds": 4,
       "baths": 2,
@@ -15353,7 +15714,34 @@
       "town": "Lancaster",
       "state": "PA",
       "zip": "17603",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/546-emmett-st-scranton-pa/3zs8hldl4nt0s",
+      "source": "homes.com",
+      "title": "546 Emmett St, Scranton, PA 18505 | Homes.com",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-26T17:34:55.665527+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 129900,
+      "beds": null,
+      "baths": null,
+      "sqft": 1233,
+      "units": 2,
+      "property_type": "multifamily",
+      "town": "Scranton",
+      "state": "PA",
+      "zip": "18505",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/NJ/Bound-Brook/51-W-2nd-St-08805/home/37720096",
@@ -15378,33 +15766,6 @@
       "town": "Bound Brook",
       "state": "NJ",
       "zip": "08805",
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.homes.com/property/546-emmett-st-scranton-pa/3zs8hldl4nt0s",
-      "source": "homes.com",
-      "title": "546 Emmett St, Scranton, PA 18505",
-      "markets": [
-        "easton",
-        "central-pa-york"
-      ],
-      "first_seen": "2026-10-26T17:34:55.665527+00:00",
-      "last_seen": "2026-11-25T21:56:24.112454+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-11-25T21:56:24.112454+00:00",
-      "price": 235000,
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1400,
-      "units": 2,
-      "property_type": "multifamily",
-      "town": "Scranton",
-      "state": "PA",
-      "zip": "18505",
       "search_excluded": true,
       "not_searched_this_run": false
     },
@@ -15877,31 +16238,6 @@
       "not_searched_this_run": false
     },
     {
-      "url": "https://www.homes.com/property/922-2nd-street-pike-southampton-pa/p5dcgyz6hgr98",
-      "source": "homes.com",
-      "title": "922 2nd Street Pike, Southampton, PA 18966",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
-      "listing_status": "pending",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "PENDING",
-      "facts_observed_at": "2026-11-27T21:34:42.152912+00:00",
-      "price": 699900,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 3515,
-      "units": 3,
-      "property_type": "multifamily",
-      "town": "Southampton",
-      "state": "PA",
-      "zip": "18966",
-      "condition_evidence": null
-    },
-    {
       "url": "https://www.homes.com/property/9-old-farm-rd-bedminster-nj/qztbbf3fh9x9v",
       "source": "homes.com",
       "title": "9 Old Farm Rd, Bedminster, NJ 07921",
@@ -15909,12 +16245,12 @@
         "bedminster"
       ],
       "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 1540000,
       "beds": 4,
       "baths": 5,
@@ -15925,8 +16261,7 @@
       "state": "NJ",
       "zip": "07921",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/6-william-st-montclair-nj/sd9x6v4brhjdx",
@@ -15936,12 +16271,12 @@
         "bedminster"
       ],
       "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 739000,
       "beds": 4,
       "baths": 2,
@@ -15952,8 +16287,7 @@
       "state": "NJ",
       "zip": "07042",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/17-lincoln-ave-dover-nj-unit-19/0nw7pd5t7tsgb",
@@ -15963,12 +16297,12 @@
         "bedminster"
       ],
       "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 10367,
       "beds": 6,
       "baths": 4,
@@ -15979,8 +16313,59 @@
       "state": "NJ",
       "zip": "07801",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/922-2nd-street-pike-southampton-pa/p5dcgyz6hgr98",
+      "source": "homes.com",
+      "title": "922 2nd Street Pike, Southampton, PA 18966",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-25T07:29:00.256983+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "pending",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "PENDING",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 699900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 3515,
+      "units": 3,
+      "property_type": "multifamily",
+      "town": "Southampton",
+      "state": "PA",
+      "zip": "18966",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/4401-ridgewood-dr-finleyville-pa/le27f7wfp4b8z",
+      "source": "homes.com",
+      "title": "4401 Ridgewood Dr, Finleyville, PA 15332",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-25T07:29:00.256983+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 250000,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Finleyville",
+      "state": "PA",
+      "zip": "15332",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/105-107-109-111-highfill-ave-liberty-nc/dltfe2ysp5zr6",
@@ -16005,32 +16390,6 @@
       "town": "Liberty",
       "state": "NC",
       "zip": "27298",
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/4401-ridgewood-dr-finleyville-pa/le27f7wfp4b8z",
-      "source": "homes.com",
-      "title": "4401 Ridgewood Dr, Finleyville, PA 15332",
-      "markets": [
-        "college-indiana-pa"
-      ],
-      "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-11-22T11:10:13.622490+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-11-22T11:10:13.622490+00:00",
-      "price": 250000,
-      "beds": 4,
-      "baths": 2,
-      "sqft": null,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Finleyville",
-      "state": "PA",
-      "zip": "15332",
       "search_excluded": false,
       "not_searched_this_run": true
     },
@@ -16615,7 +16974,7 @@
       ],
       "first_seen": "2026-10-25T07:06:26.885578+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16629,7 +16988,9 @@
       "town": "South Bound Brook",
       "state": "NJ",
       "zip": "08880",
-      "condition_evidence": "recently renovated"
+      "condition_evidence": "recently renovated",
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/Bound-Brook/437-Talmadge-Ave-08805/home/37721661",
@@ -16640,7 +17001,7 @@
       ],
       "first_seen": "2026-10-25T07:06:26.885578+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16654,7 +17015,9 @@
       "town": "Bound Brook",
       "state": "NJ",
       "zip": "08805",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/South-Bound-Brook/240-Cedar-St-08880/home/37981354",
@@ -16665,7 +17028,7 @@
       ],
       "first_seen": "2026-10-25T07:06:26.885578+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16679,7 +17042,9 @@
       "town": "South Bound Brook",
       "state": "NJ",
       "zip": "08880",
-      "condition_evidence": null
+      "condition_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Emmaus/342-Main-St-18049/home/202235467",
@@ -17677,12 +18042,12 @@
         "bedminster"
       ],
       "first_seen": "2026-10-25T06:33:44.355056+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 859000,
       "beds": 4,
       "baths": 4,
@@ -17693,8 +18058,7 @@
       "state": "NJ",
       "zip": "07071",
       "condition_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Easton/833-Walnut-Ave-18042/home/59195540",
@@ -17704,12 +18068,12 @@
         "easton"
       ],
       "first_seen": "2026-10-25T06:33:44.355056+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
       "price": 259900,
       "beds": 3,
       "baths": 2,
@@ -17720,8 +18084,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Allentown/146-N-11th-St-18102/home/59196518",
@@ -17750,6 +18113,84 @@
       "not_searched_this_run": true
     },
     {
+      "url": "https://www.homes.com/property/400-prospect-ave-asbury-park-nj/k4xdjv83tmy83",
+      "source": "homes.com",
+      "title": "400 Prospect Ave, Asbury Park, NJ 07712 | Homes.com",
+      "markets": [
+        "bedminster"
+      ],
+      "first_seen": "2026-10-25T06:07:06.000135+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 550000,
+      "beds": 7,
+      "baths": 4,
+      "sqft": 1000,
+      "units": 4,
+      "property_type": "multifamily",
+      "town": "Asbury Park",
+      "state": "NJ",
+      "zip": "07712",
+      "condition_evidence": "Recently renovated",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/491-prospect-rd-warminster-pa/wdykehl7648b2",
+      "source": "homes.com",
+      "title": "491 Prospect Rd, Warminster, PA 18974",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-25T06:07:06.000135+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 1150000,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 2184,
+      "units": 4,
+      "property_type": "multifamily",
+      "town": "Warminster",
+      "state": "PA",
+      "zip": "18974",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Easton/1337-Washington-St-18042/home/73691347",
+      "source": "redfin.com",
+      "title": "1337 Washington St, Easton, PA 18042 | MLS# 781633 | Redfin",
+      "markets": [
+        "easton"
+      ],
+      "first_seen": "2026-10-25T06:07:06.000135+00:00",
+      "last_seen": "2026-11-28T20:29:40.847597+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
+      "price": 530000,
+      "beds": 6,
+      "baths": 3.5,
+      "sqft": 3778,
+      "units": 4,
+      "property_type": "fourplex",
+      "town": "Easton",
+      "state": "PA",
+      "zip": "18042",
+      "condition_evidence": "Turnkey",
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.redfin.com/NJ/Raritan/89-W-Somerset-St-08869/home/37967661",
       "source": "redfin.com",
       "title": "87-89 W Somerset St, Raritan, NJ 08869 | MLS# 4046263 | Redfin",
@@ -17758,7 +18199,7 @@
       ],
       "first_seen": "2026-10-25T06:07:06.000135+00:00",
       "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -17772,84 +18213,7 @@
       "town": "Raritan",
       "state": "NJ",
       "zip": "08869",
-      "condition_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/491-prospect-rd-warminster-pa/wdykehl7648b2",
-      "source": "homes.com",
-      "title": "491 Prospect Rd, Warminster, PA 18974",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-10-25T06:07:06.000135+00:00",
-      "last_seen": "2026-11-27T21:34:42.152912+00:00",
-      "observed_this_run": true,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-11-27T21:34:42.152912+00:00",
-      "price": 1150000,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 2184,
-      "units": 4,
-      "property_type": "multifamily",
-      "town": "Warminster",
-      "state": "PA",
-      "zip": "18974",
-      "condition_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/400-prospect-ave-asbury-park-nj/k4xdjv83tmy83",
-      "source": "homes.com",
-      "title": "400 Prospect Ave, Asbury Park, NJ 07712 | Homes.com",
-      "markets": [
-        "bedminster"
-      ],
-      "first_seen": "2026-10-25T06:07:06.000135+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
-      "price": 550000,
-      "beds": 7,
-      "baths": 4,
-      "sqft": 1000,
-      "units": 4,
-      "property_type": "multifamily",
-      "town": "Asbury Park",
-      "state": "NJ",
-      "zip": "07712",
-      "condition_evidence": "Recently renovated",
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.redfin.com/PA/Easton/1337-Washington-St-18042/home/73691347",
-      "source": "redfin.com",
-      "title": "1337 Washington St, Easton, PA 18042 | MLS# 781633 | Redfin",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-10-25T06:07:06.000135+00:00",
-      "last_seen": "2026-11-26T21:51:27.504701+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-26T21:51:27.504701+00:00",
-      "price": 530000,
-      "beds": 6,
-      "baths": 3.5,
-      "sqft": 3778,
-      "units": 4,
-      "property_type": "fourplex",
-      "town": "Easton",
-      "state": "PA",
-      "zip": "18042",
-      "condition_evidence": "Turnkey",
+      "condition_evidence": null,
       "search_excluded": false,
       "not_searched_this_run": true
     },
