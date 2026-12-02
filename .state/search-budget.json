@@ -1,8 +1,9 @@
 {
   "month": "2026-12",
-  "reserved": 16,
+  "reserved": 28,
   "runs": [
     "46565162567",
-    "2026-12:homes-probe-v2"
+    "2026-12:homes-probe-v2",
+    "46869091487"
   ]
 }
