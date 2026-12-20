@@ -1,6 +1,890 @@
 {
-  "generated_at": "2026-12-19T12:35:43.213166+00:00",
+  "generated_at": "2026-12-20T12:37:34.623820+00:00",
   "results": [
+    {
+      "url": "https://www.homes.com/property/699-n-park-dr-salisbury-md/tl3v4y2qzepee",
+      "source": "homes.com",
+      "title": "699 N Park Dr, Salisbury, MD 21804",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "sold",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Recently Sold",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 310000,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2016,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Salisbury",
+      "state": "MD",
+      "zip": "21804",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/225-n-division-st-salisbury-md/y2dcqnfg23zk6",
+      "source": "homes.com",
+      "title": "225 N Division St, Salisbury, MD 21801",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": null,
+      "baths": null,
+      "sqft": 16528,
+      "units": null,
+      "property_type": null,
+      "town": "Salisbury",
+      "state": "MD",
+      "zip": "21801",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/2517-fait-ave-baltimore-md/2c6j1vy8gr0r8",
+      "source": "homes.com",
+      "title": "2517 Fait Ave, Baltimore, MD 21224 | Homes.com",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2070,
+      "units": null,
+      "property_type": null,
+      "town": "Baltimore",
+      "state": "MD",
+      "zip": "21224",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/4573-powell-school-rd-parsonsburg-md/t3e4wyjj2b887",
+      "source": "homes.com",
+      "title": "4573 Powell School Rd, Parsonsburg, MD 21849 | Homes.com",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2098,
+      "units": null,
+      "property_type": null,
+      "town": "Parsonsburg",
+      "state": "MD",
+      "zip": "21849",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/0-maryland-354-willards-md/cxtl0wces47dt?l=2khbtsmmr2j91",
+      "source": "homes.com",
+      "title": "0 Maryland 354 Willards, MD",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 65000,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": null,
+      "state": null,
+      "zip": null,
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/4400-shelltown-rd-marion-md/k0qkl5pyvh5ld",
+      "source": "homes.com",
+      "title": "4400 Shelltown Rd, Marion, MD 21838 | Homes.com",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 2300000,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": "Marion",
+      "state": "MD",
+      "zip": "21838",
+      "condition_evidence": "Turnkey",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/9900-coastal-hwy-ocean-city-md-unit-1903/bsf0pxdtdrk18",
+      "source": "homes.com",
+      "title": "Century I Condominium 9900 Coastal Hwy Unit 1903 Ocean City, MD 21842",
+      "markets": [
+        "maryland-eastern-shore"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "pending",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "UNDER CONTRACT",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 544995,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1260,
+      "units": null,
+      "property_type": null,
+      "town": null,
+      "state": null,
+      "zip": null,
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Harrisburg/215-Woodbine-St-17110/home/122620852",
+      "source": "redfin.com",
+      "title": "215 Woodbine St, Harrisburg, PA 17110 | MLS# PADA2064124 | Redfin",
+      "markets": [
+        "central-pa-harrisburg"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 350000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 2678,
+      "units": null,
+      "property_type": null,
+      "town": "Harrisburg",
+      "state": "PA",
+      "zip": "17110",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/New-Cumberland/501-Market-St-17070/home/169898465",
+      "source": "redfin.com",
+      "title": "501 Market St, New Cumberland, PA 17070 | MLS# PACB2054590 | Redfin",
+      "markets": [
+        "central-pa-harrisburg"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 319900,
+      "beds": 5,
+      "baths": 1,
+      "sqft": 2400,
+      "units": 2,
+      "property_type": "duplex",
+      "town": "New Cumberland",
+      "state": "PA",
+      "zip": "17070",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Lemoyne/622-Market-St-17043/home/146773930",
+      "source": "redfin.com",
+      "title": "622-624 Market St, Lemoyne, PA 17043 | MLS# PACB2057076 | Redfin",
+      "markets": [
+        "central-pa-harrisburg"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 465000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": "Lemoyne",
+      "state": "PA",
+      "zip": "17043",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Harrisburg/2448-Walnut-St-17103/home/160506408",
+      "source": "redfin.com",
+      "title": "2448 Walnut St, Harrisburg, PA 17103 | MLS# PADA2063174 | Redfin",
+      "markets": [
+        "central-pa-harrisburg"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 365000,
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 2600,
+      "units": null,
+      "property_type": null,
+      "town": "Harrisburg",
+      "state": "PA",
+      "zip": "17103",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Steelton/335-Pine-St-17113/home/123700939",
+      "source": "redfin.com",
+      "title": "335 Pine St, Steelton, PA 17113 | MLS# PADA2061716 | Redfin",
+      "markets": [
+        "central-pa-harrisburg"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 235000,
+      "beds": 5,
+      "baths": null,
+      "sqft": 2856,
+      "units": null,
+      "property_type": null,
+      "town": "Steelton",
+      "state": "PA",
+      "zip": "17113",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Harrisburg/1353-Vernon-St-17104/home/123874835",
+      "source": "redfin.com",
+      "title": "1353 Vernon St, Harrisburg, PA 17104 | MLS# PADA2058916 | Redfin",
+      "markets": [
+        "central-pa-harrisburg"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 149900,
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2310,
+      "units": 2,
+      "property_type": "duplex",
+      "town": "Harrisburg",
+      "state": "PA",
+      "zip": "17104",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/0-upper-brush-valley-rd-centre-hall-pa/1jhlxrlb1544h",
+      "source": "homes.com",
+      "title": "0 Upper Brush Valley Rd, Centre Hall, PA 16828",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 1500000,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": "Centre Hall",
+      "state": "PA",
+      "zip": "16828",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/255-red-haven-rd-new-cumberland-pa/29706hw2hmkm0",
+      "source": "homes.com",
+      "title": "255 Red Haven Rd, New Cumberland, PA 17070 | Homes.com",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 251600,
+      "beds": null,
+      "baths": 2,
+      "sqft": 1490,
+      "units": 4,
+      "property_type": "multifamily",
+      "town": "New Cumberland",
+      "state": "PA",
+      "zip": "17070",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/NY/Ithaca/128-Eddy-St-14850/home/140313718",
+      "source": "redfin.com",
+      "title": "128 Eddy St, Ithaca, NY 14850 | MLS# R1719904 | Redfin",
+      "markets": [
+        "college-ithaca"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 950000,
+      "beds": 7,
+      "baths": 4,
+      "sqft": 3446,
+      "units": null,
+      "property_type": null,
+      "town": "Ithaca",
+      "state": "NY",
+      "zip": "14850",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/NY/Ithaca/327-Coddington-Rd-14850/home/140272544",
+      "source": "redfin.com",
+      "title": "327 Coddington Rd, Ithaca, NY 14850 | MLS# R1694420 | Redfin",
+      "markets": [
+        "college-ithaca"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 485000,
+      "beds": 6,
+      "baths": 4,
+      "sqft": 4056,
+      "units": null,
+      "property_type": null,
+      "town": "Ithaca",
+      "state": "NY",
+      "zip": "14850",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/NY/Ithaca/308-Fairmount-Ave-14850/home/140162949",
+      "source": "redfin.com",
+      "title": "308 Fairmount Ave, Ithaca, NY 14850 | MLS# R1679498 | Redfin",
+      "markets": [
+        "college-ithaca"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 1000000,
+      "beds": 7,
+      "baths": null,
+      "sqft": 2358,
+      "units": 7,
+      "property_type": "multifamily",
+      "town": "Ithaca",
+      "state": "NY",
+      "zip": "14850",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/813-lehigh-ave-vestal-ny/760s3bx8b157z",
+      "source": "homes.com",
+      "title": "813 Lehigh Ave, Vestal, NY 13850",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 165000,
+      "beds": 3,
+      "baths": 1.5,
+      "sqft": 1600,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Vestal",
+      "state": "NY",
+      "zip": "13850",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/944-lehigh-ave-vestal-ny/1f42f8lg6wkks",
+      "source": "homes.com",
+      "title": "944 Lehigh Ave, Vestal, NY 13850",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 155500,
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1696,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Vestal",
+      "state": "NY",
+      "zip": "13850",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/2025-state-highway-8-mount-upton-ny/q70e5h13my3en",
+      "source": "homes.com",
+      "title": "2025 State Highway 8, Mount Upton, NY 13809",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 325000,
+      "beds": 4,
+      "baths": 2.5,
+      "sqft": 3168,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Mount Upton",
+      "state": "NY",
+      "zip": "13809",
+      "condition_evidence": null,
+      "seller_finance_evidence": "Owner financing"
+    },
+    {
+      "url": "https://www.redfin.com/MI/Lansing/2114-Reo-Rd-48910/home/132242155",
+      "source": "redfin.com",
+      "title": "2114 Reo Rd, Lansing, MI 48910 | MLS# 298111 | Redfin",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 76900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 680,
+      "units": null,
+      "property_type": null,
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48910",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/2229-Forest-Ave_Lansing_MI_48910_M35221-48105",
+      "source": "realtor.com",
+      "title": "2229 Forest Ave, Lansing, MI 48910 [Updated 5/11]",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 99000,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 653,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48910",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/MI/Lansing/927-Clark-St-48906/home/132032154",
+      "source": "redfin.com",
+      "title": "927 Clark St, Lansing, MI 48906 | MLS# 299084 | Redfin",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 79900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 720,
+      "units": null,
+      "property_type": null,
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48906",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/216-W-Jolly-Rd_Lansing_MI_48910_M32326-66264",
+      "source": "realtor.com",
+      "title": "216 W Jolly Rd, Lansing, MI 48910 [Updated 10/6]",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 120500,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48910",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/2533-S-Washington-Ave_Lansing_MI_48910_M42683-72710",
+      "source": "realtor.com",
+      "title": "2533 S Washington Ave, Lansing, MI 48910 [Updated 5/14]",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 119900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 767,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48910",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/MI/Lansing/211-N-Deerfield-Ave-48917/home/132139657",
+      "source": "redfin.com",
+      "title": "211 N Deerfield Ave, Lansing, MI 48917 | MLS# 298454 | Redfin",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 157500,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1148,
+      "units": null,
+      "property_type": null,
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48917",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/MI/Lansing/612-Dunlap-St-48910/home/132486732",
+      "source": "redfin.com",
+      "title": "612 Dunlap St, Lansing, MI 48910 | MLS# 296317 | Redfin",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 125000,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1024,
+      "units": null,
+      "property_type": null,
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48910",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/MI/Lansing/612-Baker-St-48910/home/132462661",
+      "source": "redfin.com",
+      "title": "612 Baker St, Lansing, MI 48910 | MLS# 26032624 | Redfin",
+      "markets": [
+        "affordable-lansing"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 75000,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1006,
+      "units": null,
+      "property_type": null,
+      "town": "Lansing",
+      "state": "MI",
+      "zip": "48910",
+      "condition_evidence": "turnkey",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/21816-madison-st-saint-clair-shores-mi/k1v06cgjs6efe",
+      "source": "homes.com",
+      "title": "21816 Madison St, Saint Clair Shores, MI 48081 | Homes.com",
+      "markets": [
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 239999,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1158,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Saint Clair Shores",
+      "state": "MI",
+      "zip": "48081",
+      "condition_evidence": "Turnkey",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/1070-ahmeek-st-mohawk-mi/bxz5fz94t8bfd",
+      "source": "homes.com",
+      "title": "1070 Ahmeek St, Mohawk, MI 49950",
+      "markets": [
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "sold",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Recently Sold",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 168000,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 832,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Mohawk",
+      "state": "MI",
+      "zip": "49950",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/69205-garver-lake-rd-edwardsburg-mi-unit-17/dmmylet4xy2w8",
+      "source": "homes.com",
+      "title": "69205 Garver Lake Rd Unit 17, Edwardsburg, MI 49112",
+      "markets": [
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 79900,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1600,
+      "units": null,
+      "property_type": null,
+      "town": "Edwardsburg",
+      "state": "MI",
+      "zip": "49112",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/1506-N-Olive-St_South-Bend_IN_46628_M32575-22219",
+      "source": "realtor.com",
+      "title": "1506 N Olive St, South Bend, IN 46628 [Updated 12/16]",
+      "markets": [
+        "affordable-south-bend"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 89900,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "units": null,
+      "property_type": null,
+      "town": "South Bend",
+      "state": "IN",
+      "zip": "46628",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/IN/South-Bend/55452-Mayflower-Rd-46628/home/138908362",
+      "source": "redfin.com",
+      "title": "55452 Mayflower Rd, South Bend, IN 46628 | MLS# 202633636 | Redfin",
+      "markets": [
+        "affordable-south-bend"
+      ],
+      "first_seen": "2026-12-20T12:37:34.623820+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "pending",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "UNDER CONTRACT",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 99995,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 3020,
+      "units": null,
+      "property_type": null,
+      "town": "South Bend",
+      "state": "IN",
+      "zip": "46628",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
     {
       "url": "https://www.redfin.com/MD/Dundalk/3111-Liberty-Pkwy-21222/home/9349170",
       "source": "redfin.com",
@@ -10,7 +894,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -25,7 +909,9 @@
       "state": "MD",
       "zip": "21222",
       "condition_evidence": "Turnkey",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.realtor.com/realestateandhomes-detail/5237-E-Joppa-Rd_Perry-Hall_MD_21128_M52842-78036",
@@ -36,7 +922,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -51,7 +937,9 @@
       "state": "MD",
       "zip": "21128",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/MD/Baltimore/2730-Reisterstown-Rd-21215/home/10914862",
@@ -62,7 +950,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -77,7 +965,9 @@
       "state": "MD",
       "zip": "21215",
       "condition_evidence": "turn-key",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/MD/Baltimore/2902-N-Loudon-Ave-21216/home/11217191",
@@ -88,7 +978,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -103,7 +993,9 @@
       "state": "MD",
       "zip": "21216",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/5027-judicial-way-frederick-md/2mjq16tthg01b",
@@ -114,7 +1006,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -129,7 +1021,9 @@
       "state": "MD",
       "zip": "21703",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2815-shearwater-ln-frederick-md/jhc9n241261tj",
@@ -140,7 +1034,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -155,7 +1049,9 @@
       "state": "MD",
       "zip": "21701",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/63-clydesdale-ln-prince-frederick-md/1rs8c61kyzsgk",
@@ -166,7 +1062,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -181,7 +1077,9 @@
       "state": "MD",
       "zip": "20678",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/foundry-square-senior-62-frederick-md/s4dfk4wd6lvlr",
@@ -192,7 +1090,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -207,7 +1105,9 @@
       "state": null,
       "zip": null,
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/307-summit-hall-rd-gaithersburg-md/xhmyswd0nhgfp",
@@ -218,7 +1118,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -233,7 +1133,9 @@
       "state": "MD",
       "zip": "20877",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/7210-islip-way-hanover-md-unit-a/9ct8t0yds8weq",
@@ -244,7 +1146,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -259,7 +1161,9 @@
       "state": "MD",
       "zip": "21076",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/15815-frederick-rd-rockville-md/jzdj0dybt6bqx",
@@ -270,7 +1174,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -285,7 +1189,9 @@
       "state": "MD",
       "zip": "20855",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/714-maryland-ave-hagerstown-md/p8h6dp5l1q80b",
@@ -296,7 +1202,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -311,7 +1217,9 @@
       "state": "MD",
       "zip": "21740",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/815-NE-Woodcrest-Ave-97330/home/25901117",
@@ -322,7 +1230,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -337,7 +1245,9 @@
       "state": "OR",
       "zip": "97330",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.realtor.com/realestateandhomes-detail/4270-NE-Highway-20_Corvallis_OR_97330_M13443-11419",
@@ -348,7 +1258,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -363,7 +1273,9 @@
       "state": "OR",
       "zip": "97330",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/620-NW-19th-St-97330/home/25920175",
@@ -374,7 +1286,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -389,7 +1301,9 @@
       "state": "OR",
       "zip": "97330",
       "condition_evidence": "turnkey",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/1020-SW-E-Ave-97333/home/25922942",
@@ -400,7 +1314,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -415,7 +1329,9 @@
       "state": "OR",
       "zip": "97333",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/4475-SE-3rd-St-97333/home/25922232",
@@ -426,7 +1342,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -441,7 +1357,9 @@
       "state": "OR",
       "zip": "97333",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/811-SW-Jefferson-Ave-97333/home/203177161",
@@ -452,7 +1370,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -467,7 +1385,9 @@
       "state": "OR",
       "zip": "97333",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/404-SW-9th-St-97333/home/25903938",
@@ -478,7 +1398,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -493,7 +1413,9 @@
       "state": "OR",
       "zip": "97333",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/204-NW-27th-St-97330/home/25894915",
@@ -504,7 +1426,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -519,7 +1441,9 @@
       "state": "OR",
       "zip": "97330",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/OR/Corvallis/1072-SW-E-Ave-97333/home/25904724",
@@ -530,7 +1454,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Off market jun 2018 for $452K",
@@ -545,7 +1469,9 @@
       "state": "OR",
       "zip": "97333",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2201-n-craig-rd-spokane-wa-unit-114/vjvwb0cvcg0px",
@@ -556,7 +1482,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -571,7 +1497,9 @@
       "state": "WA",
       "zip": "99224",
       "condition_evidence": "Move In Ready",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/25214-n-rothrock-rd-prosser-wa/nssfqedmtt45m",
@@ -582,7 +1510,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -597,7 +1525,9 @@
       "state": "WA",
       "zip": "99350",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2103-w-5th-ave-spokane-wa/lenfsgdlhdvqm",
@@ -608,7 +1538,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
@@ -623,7 +1553,9 @@
       "state": "WA",
       "zip": "99201",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2452-nw-columbia-ave-east-wenatchee-wa-unit-56/0ztvh5dw5zm05",
@@ -634,7 +1566,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING",
@@ -649,7 +1581,9 @@
       "state": "WA",
       "zip": "98802",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/3448-hoffman-hill-blvd-dupont-wa/j6qp6ne68hrll",
@@ -660,7 +1594,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING",
@@ -675,7 +1609,9 @@
       "state": "WA",
       "zip": "98327",
       "condition_evidence": "MOVE-IN READY",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/100-rock-hill-rd-pomeroy-wa/extg8741g9n8n",
@@ -686,7 +1622,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -701,7 +1637,9 @@
       "state": "WA",
       "zip": "99347",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2700-fruitvale-blvd-yakima-wa-unit-14/82ereh9jmj86g",
@@ -712,7 +1650,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -727,7 +1665,9 @@
       "state": "WA",
       "zip": "98902",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/3105-w-decatur-ave-spokane-wa/wl0m9nbme4br8",
@@ -738,7 +1678,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
@@ -753,7 +1693,9 @@
       "state": "WA",
       "zip": "99205",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/13901-s-s-clear-lake-way-spc-609-way-cheney-wa-unit-spc-609/923xvbr0h9g8j",
@@ -764,7 +1706,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -779,7 +1721,9 @@
       "state": "WA",
       "zip": "99004",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/1326-tuscany-place-richland-wa/4160dl0r7ej3b",
@@ -790,7 +1734,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -805,7 +1749,9 @@
       "state": "WA",
       "zip": "99352",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/ID/Moscow/623-S-Blaine-St-83843/home/205405850",
@@ -816,7 +1762,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -831,7 +1777,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/ID/Moscow/310-S-Van-Buren-St-83843/home/202687706",
@@ -842,7 +1790,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "sold",
       "status_basis": "Exa indexed text",
       "status_evidence": "Sold on aug 2026",
@@ -857,7 +1805,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/ID/Moscow/1110-S-Main-St-83843/home/173230501",
@@ -868,7 +1818,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -883,7 +1833,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/ID/Moscow/416-N-Van-Buren-St-83843/unit-B/home/106615735",
@@ -894,7 +1846,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Off market",
@@ -909,7 +1861,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/ID/Moscow/1021-Orchard-Ave-83843/home/109758184",
@@ -920,7 +1874,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -935,7 +1889,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.realtor.com/realestateandhomes-detail/936-Johnson-St-38_Moscow_ID_83843_M25728-44324",
@@ -946,7 +1902,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Off Market",
@@ -961,7 +1917,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/ID/Moscow/115-N-Jackson-St-83843/home/175842115",
@@ -972,7 +1930,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -987,7 +1945,9 @@
       "state": "ID",
       "zip": "83843",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/612-e-300-s-salt-lake-city-ut/4ek6gx4sq5b06",
@@ -998,7 +1958,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1013,7 +1973,9 @@
       "state": "UT",
       "zip": "84102",
       "condition_evidence": "recently renovated",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/687-s-guy-ln-ivins-ut-unit-7/gsj8jx1fq0efv",
@@ -1024,7 +1986,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1039,7 +2001,9 @@
       "state": "UT",
       "zip": "84738",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/14475-n-buck-horn-trail-kamas-ut/f99ykbvgz3qpc",
@@ -1050,7 +2014,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1065,7 +2029,9 @@
       "state": "UT",
       "zip": "84036",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/846-n-sapphire-st-morgan-ut/bgeclmcdv8fte",
@@ -1076,7 +2042,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1091,7 +2057,9 @@
       "state": "UT",
       "zip": "84050",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/414-s-cottonwood-brookside-ut/8csrb27ejgf9b",
@@ -1102,7 +2070,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1117,7 +2085,9 @@
       "state": "UT",
       "zip": "84782",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/51-aspen-loop-oakley-ut/zvqrxg11bxqss",
@@ -1128,7 +2098,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1143,7 +2113,9 @@
       "state": "UT",
       "zip": "84055",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/4196-hidden-lake-rd-kamas-ut/98hf2yhbtrvyv",
@@ -1154,7 +2126,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "UNDER CONTRACT",
@@ -1169,7 +2141,9 @@
       "state": "UT",
       "zip": "84036",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/724-w-1720-n-provo-ut-unit-308/cmzyjvgcckv1t",
@@ -1180,7 +2154,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1195,7 +2169,9 @@
       "state": "UT",
       "zip": "84604",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/252-e-5000-s-washington-terrace-ut-unit-2/vtpxryq9m0v5r",
@@ -1206,7 +2182,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1221,7 +2197,9 @@
       "state": "UT",
       "zip": "84405",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/1527-w-400-n-ogden-ut/gfcy836hy64fr",
@@ -1232,7 +2210,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1247,7 +2225,9 @@
       "state": "UT",
       "zip": "84404",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/227-Hudson-St-19601/home/38229274",
@@ -1258,7 +2238,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -1273,7 +2253,9 @@
       "state": "PA",
       "zip": "19601",
       "condition_evidence": "move-in ready",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/929-Washington-St-19601/home/38202884",
@@ -1284,7 +2266,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -1299,7 +2281,9 @@
       "state": "PA",
       "zip": "19601",
       "condition_evidence": "recently renovated",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/88-dunlop-ave-buffalo-ny/4wper1r41yy24",
@@ -1310,7 +2294,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1325,7 +2309,9 @@
       "state": "NY",
       "zip": "14215",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/638-e-utica-st-buffalo-ny/w2e75cs580p75",
@@ -1336,7 +2322,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1351,7 +2337,9 @@
       "state": "NY",
       "zip": "14211",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/15-mckenzie-ct-buffalo-ny/f762lf3s63ke9",
@@ -1362,7 +2350,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1377,7 +2365,9 @@
       "state": "NY",
       "zip": "14227",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/50-gates-cir-buffalo-ny/0ztyge3vk4e1g",
@@ -1388,7 +2378,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1403,7 +2393,9 @@
       "state": "NY",
       "zip": "14209",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/251-main-st-buffalo-ny-unit-300/wjzjmg51xxw30",
@@ -1414,7 +2406,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1429,7 +2421,9 @@
       "state": "NY",
       "zip": "14203",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/127-hiler-ave-buffalo-ny/0wmp24e1re40d",
@@ -1440,7 +2434,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1455,7 +2449,9 @@
       "state": "NY",
       "zip": "14217",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/228-oakvale-blvd-buffalo-ny/f3r5exr2rgxkg",
@@ -1466,7 +2462,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1481,7 +2477,9 @@
       "state": "NY",
       "zip": "14223",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/123-coolidge-rd-buffalo-ny/3c51rs237sjjk",
@@ -1492,7 +2490,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1507,7 +2505,9 @@
       "state": "NY",
       "zip": "14220",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/230-country-pkwy-buffalo-ny/gwgyes8s95b6q",
@@ -1518,7 +2518,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -1533,7 +2533,9 @@
       "state": "NY",
       "zip": "14221",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.realtor.com/realestateandhomes-detail/81-Myrtle-St_Rochester_NY_14606_M45459-10343",
@@ -1544,7 +2546,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -1559,7 +2561,9 @@
       "state": "NY",
       "zip": "14606",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/327-Rand-St-14615/home/72525019",
@@ -1570,7 +2574,7 @@
       ],
       "first_seen": "2026-12-19T12:35:43.213166+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -1585,22 +2589,24 @@
       "state": "NY",
       "zip": "14615",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/11636-lynch-rd-worton-md/l3cmnncbqhtgt",
       "source": "homes.com",
       "title": "11636 Lynch Rd, Worton, MD 21678",
       "markets": [
-        "maryland-western"
+        "maryland-eastern-shore"
       ],
       "first_seen": "2026-12-18T12:37:48.634533+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
       "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 299000,
       "beds": 3,
       "baths": 1.5,
@@ -1618,15 +2624,15 @@
       "source": "homes.com",
       "title": "1909 Harlem Ave, Baltimore, MD 21217",
       "markets": [
-        "maryland-western"
+        "maryland-eastern-shore"
       ],
       "first_seen": "2026-12-18T12:37:48.634533+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
       "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": null,
       "beds": 4,
       "baths": 2,
@@ -1664,8 +2670,8 @@
       "zip": "18020",
       "condition_evidence": "fully renovated",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/895-warburton-rd-elkton-md/f5wnb617qbm43",
@@ -10798,6 +11804,136 @@
       "not_searched_this_run": true
     },
     {
+      "url": "https://www.homes.com/property/98-park-ave-binghamton-ny/v7zyn68qjg7sq",
+      "source": "homes.com",
+      "title": "98 Park Ave, Binghamton, NY 13903 | Homes.com",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-13T04:50:01.221133+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "sold",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Recently Sold",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 70000,
+      "beds": 5,
+      "baths": 4.5,
+      "sqft": 2596,
+      "units": 5,
+      "property_type": "multifamily",
+      "town": "Binghamton",
+      "state": "NY",
+      "zip": "13903",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/56-powers-rd-binghamton-ny/vpgty6j2nx95z",
+      "source": "homes.com",
+      "title": "56 Powers Rd, Binghamton, NY 13903",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-13T04:50:01.221133+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 149900,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1460,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Binghamton",
+      "state": "NY",
+      "zip": "13903",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/3-gerald-st-norwich-ny/bk5ecsdwwb8qb",
+      "source": "homes.com",
+      "title": "3 Gerald St, Norwich, NY 13815",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-13T04:50:01.221133+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 138000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2236,
+      "units": null,
+      "property_type": null,
+      "town": "Norwich",
+      "state": "NY",
+      "zip": "13815",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/35-clifton-blvd-binghamton-ny/fs42p4mes1nsb",
+      "source": "homes.com",
+      "title": "35 Clifton Blvd, Binghamton, NY 13903",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-13T04:50:01.221133+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 4332,
+      "units": null,
+      "property_type": null,
+      "town": "Binghamton",
+      "state": "NY",
+      "zip": "13903",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/116-beethoven-st-binghamton-ny/spdys2hb54e0s",
+      "source": "homes.com",
+      "title": "116 Beethoven St, Binghamton, NY 13905",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-13T04:50:01.221133+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 800,
+      "units": null,
+      "property_type": null,
+      "town": "Binghamton",
+      "state": "NY",
+      "zip": "13905",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/317-8th-st-se-cedar-rapids-ia/dyx8s7eecp5f5",
       "source": "homes.com",
       "title": "317 8th St SE, Cedar Rapids, IA 52401",
@@ -10966,118 +12102,6 @@
       "not_searched_this_run": true
     },
     {
-      "url": "https://www.homes.com/property/98-park-ave-binghamton-ny/v7zyn68qjg7sq",
-      "source": "homes.com",
-      "title": "98 Park Ave, Binghamton, NY 13903 | Homes.com",
-      "markets": [
-        "binghamton"
-      ],
-      "first_seen": "2026-12-13T04:50:01.221133+00:00",
-      "last_seen": "2026-12-13T04:50:01.221133+00:00",
-      "observed_this_run": false,
-      "listing_status": "sold",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Recently Sold",
-      "facts_observed_at": "2026-12-13T04:50:01.221133+00:00",
-      "price": 70000,
-      "beds": 5,
-      "baths": 4.5,
-      "sqft": 2596,
-      "units": 5,
-      "property_type": "multifamily",
-      "town": "Binghamton",
-      "state": "NY",
-      "zip": "13903",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/56-powers-rd-binghamton-ny/vpgty6j2nx95z",
-      "source": "homes.com",
-      "title": "56 Powers Rd, Binghamton, NY 13903",
-      "markets": [
-        "binghamton"
-      ],
-      "first_seen": "2026-12-13T04:50:01.221133+00:00",
-      "last_seen": "2026-12-13T04:50:01.221133+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-13T04:50:01.221133+00:00",
-      "price": 149900,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1460,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Binghamton",
-      "state": "NY",
-      "zip": "13903",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/35-clifton-blvd-binghamton-ny/fs42p4mes1nsb",
-      "source": "homes.com",
-      "title": "35 Clifton Blvd, Binghamton, NY 13903",
-      "markets": [
-        "binghamton"
-      ],
-      "first_seen": "2026-12-13T04:50:01.221133+00:00",
-      "last_seen": "2026-12-13T04:50:01.221133+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-13T04:50:01.221133+00:00",
-      "price": null,
-      "beds": 4,
-      "baths": 4,
-      "sqft": 4332,
-      "units": null,
-      "property_type": null,
-      "town": "Binghamton",
-      "state": "NY",
-      "zip": "13903",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/116-beethoven-st-binghamton-ny/spdys2hb54e0s",
-      "source": "homes.com",
-      "title": "116 Beethoven St, Binghamton, NY 13905",
-      "markets": [
-        "binghamton"
-      ],
-      "first_seen": "2026-12-13T04:50:01.221133+00:00",
-      "last_seen": "2026-12-13T04:50:01.221133+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-13T04:50:01.221133+00:00",
-      "price": null,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 800,
-      "units": null,
-      "property_type": null,
-      "town": "Binghamton",
-      "state": "NY",
-      "zip": "13905",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
       "url": "https://www.homes.com/property/25-baltimore-ave-binghamton-ny/5yqbmyxmll8nr",
       "source": "homes.com",
       "title": "25 Baltimore Ave, Binghamton, NY 13903",
@@ -11100,34 +12124,6 @@
       "town": "Binghamton",
       "state": "NY",
       "zip": "13903",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/3-gerald-st-norwich-ny/bk5ecsdwwb8qb",
-      "source": "homes.com",
-      "title": "3 Gerald St, Norwich, NY 13815",
-      "markets": [
-        "binghamton"
-      ],
-      "first_seen": "2026-12-13T04:50:01.221133+00:00",
-      "last_seen": "2026-12-13T04:50:01.221133+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-13T04:50:01.221133+00:00",
-      "price": 138000,
-      "beds": 4,
-      "baths": 3,
-      "sqft": 2236,
-      "units": null,
-      "property_type": null,
-      "town": "Norwich",
-      "state": "NY",
-      "zip": "13815",
       "condition_evidence": null,
       "seller_finance_evidence": null,
       "search_excluded": false,
@@ -12703,6 +13699,32 @@
       "not_searched_this_run": true
     },
     {
+      "url": "https://www.homes.com/property/2017-harding-ave-ypsilanti-mi/yg9dkwfw3pxd8",
+      "source": "homes.com",
+      "title": "2017 Harding Ave, Ypsilanti, MI 48197",
+      "markets": [
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-12T06:04:28.474255+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 290000,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1267,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Ypsilanti",
+      "state": "MI",
+      "zip": "48197",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.realtor.com/realestateandhomes-detail/1303-Northampton-St_Easton_PA_18042_M37904-69618",
       "source": "realtor.com",
       "title": "1303 Northampton St, Easton, PA 18042 [Updated 11/12]",
@@ -13683,34 +14705,6 @@
       "not_searched_this_run": true
     },
     {
-      "url": "https://www.homes.com/property/2017-harding-ave-ypsilanti-mi/yg9dkwfw3pxd8",
-      "source": "homes.com",
-      "title": "2017 Harding Ave, Ypsilanti, MI 48197",
-      "markets": [
-        "affordable-lansing"
-      ],
-      "first_seen": "2026-12-12T06:04:28.474255+00:00",
-      "last_seen": "2026-12-12T06:04:28.474255+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-12T06:04:28.474255+00:00",
-      "price": 290000,
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1267,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Ypsilanti",
-      "state": "MI",
-      "zip": "48197",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
       "url": "https://www.redfin.com/MI/Battle-Creek/239-Broadway-Blvd-49037/home/96192072",
       "source": "redfin.com",
       "title": "239 Broadway Blvd, Battle Creek, MI 49037 | Redfin",
@@ -13987,8 +14981,8 @@
       "zip": "46628",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/702-s-june-dr-cromwell-in/7qc3ncxlvyc7s",
@@ -14015,8 +15009,8 @@
       "zip": "46732",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/5348-s-detroiter-ln-north-judson-in/nr958bzj0c9es",
@@ -14043,8 +15037,8 @@
       "zip": "46366",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.realtor.com/realestateandhomes-detail/2008-S-Grant-St_Muncie_IN_47302_M39563-44729",
@@ -14103,6 +15097,189 @@
       "not_searched_this_run": true
     },
     {
+      "url": "https://www.homes.com/property/1221-niagara-st-flint-mi/flgf41rc5dyz1",
+      "source": "homes.com",
+      "title": "1221 Niagara St, Flint, MI 48503",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 725,
+      "units": null,
+      "property_type": null,
+      "town": "Flint",
+      "state": "MI",
+      "zip": "48503",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/4408-s-grand-traverse-st-flint-mi/ndhhn192y3h1j",
+      "source": "homes.com",
+      "title": "4408 S Grand Traverse St, Flint, MI 48507 | Homes.com",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 924,
+      "units": null,
+      "property_type": null,
+      "town": "Flint",
+      "state": "MI",
+      "zip": "48507",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/3173-connecticut-st-burton-mi/47k21gt560mz7",
+      "source": "homes.com",
+      "title": "3173 Connecticut St, Burton, MI 48519 | Homes.com",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 89900,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1370,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Burton",
+      "state": "MI",
+      "zip": "48519",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/4047-e-sheldon-st-carsonville-mi/d9628h31zvs6e",
+      "source": "homes.com",
+      "title": "4047 E Sheldon St, Carsonville, MI 48419",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1065,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Carsonville",
+      "state": "MI",
+      "zip": "48419",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/8521-corunna-rd-flint-mi-unit-8523/xs12vy0v1w6gq",
+      "source": "homes.com",
+      "title": "8521 Corunna Rd Unit 8523, Flint, MI 48532 | Homes.com",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 79900,
+      "beds": 4,
+      "baths": 1,
+      "sqft": 1904,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Flint",
+      "state": "MI",
+      "zip": "48532",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/2100-s-jackson-st-bay-city-mi/2gh57mwgn104g",
+      "source": "homes.com",
+      "title": "2100 S Jackson St, Bay City, MI 48708",
+      "markets": [
+        "affordable-flint",
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 209000,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2677,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Bay City",
+      "state": "MI",
+      "zip": "48708",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/1199-e-mt-morris-unit-d-mt-morris-unit-d-mount-morris-mi/63t3scm354yge",
+      "source": "homes.com",
+      "title": "1199 E Mt Morris Unit D Mt Morris Unit D, Mount Morris, MI 48458",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-11T06:04:54.885658+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 715,
+      "units": null,
+      "property_type": "multifamily",
+      "town": "Mount Morris",
+      "state": "MI",
+      "zip": "48458",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/189-cummings-st-rochester-ny/eb8yt62bzwc2w",
       "source": "homes.com",
       "title": "189 Cummings St, Rochester, NY 14609",
@@ -14111,7 +15288,7 @@
       ],
       "first_seen": "2026-12-11T06:04:54.885658+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -14126,7 +15303,9 @@
       "state": "NY",
       "zip": "14609",
       "condition_evidence": "fully renovated",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/26-eaton-st-hamilton-ny/weds1exjn2sl4",
@@ -14137,7 +15316,7 @@
       ],
       "first_seen": "2026-12-11T06:04:54.885658+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "UNDER CONTRACT",
@@ -14152,7 +15331,9 @@
       "state": "NY",
       "zip": "13346",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/115-westmont-dr-dothan-al/sqqrwzkrhnefw",
@@ -14291,34 +15472,6 @@
       "town": "Boaz",
       "state": "AL",
       "zip": "35957",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/2100-s-jackson-st-bay-city-mi/2gh57mwgn104g",
-      "source": "homes.com",
-      "title": "2100 S Jackson St, Bay City, MI 48708",
-      "markets": [
-        "affordable-lansing"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-12T06:04:28.474255+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-12T06:04:28.474255+00:00",
-      "price": 209000,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 2677,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Bay City",
-      "state": "MI",
-      "zip": "48708",
       "condition_evidence": null,
       "seller_finance_evidence": null,
       "search_excluded": false,
@@ -16033,174 +17186,6 @@
       "not_searched_this_run": true
     },
     {
-      "url": "https://www.homes.com/property/1221-niagara-st-flint-mi/flgf41rc5dyz1",
-      "source": "homes.com",
-      "title": "1221 Niagara St, Flint, MI 48503",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": null,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 725,
-      "units": null,
-      "property_type": null,
-      "town": "Flint",
-      "state": "MI",
-      "zip": "48503",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/4408-s-grand-traverse-st-flint-mi/ndhhn192y3h1j",
-      "source": "homes.com",
-      "title": "4408 S Grand Traverse St, Flint, MI 48507 | Homes.com",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": null,
-      "beds": 3,
-      "baths": 1,
-      "sqft": 924,
-      "units": null,
-      "property_type": null,
-      "town": "Flint",
-      "state": "MI",
-      "zip": "48507",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/3173-connecticut-st-burton-mi/47k21gt560mz7",
-      "source": "homes.com",
-      "title": "3173 Connecticut St, Burton, MI 48519 | Homes.com",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": 89900,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1370,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Burton",
-      "state": "MI",
-      "zip": "48519",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/4047-e-sheldon-st-carsonville-mi/d9628h31zvs6e",
-      "source": "homes.com",
-      "title": "4047 E Sheldon St, Carsonville, MI 48419",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": null,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 1065,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Carsonville",
-      "state": "MI",
-      "zip": "48419",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/8521-corunna-rd-flint-mi-unit-8523/xs12vy0v1w6gq",
-      "source": "homes.com",
-      "title": "8521 Corunna Rd Unit 8523, Flint, MI 48532 | Homes.com",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": 79900,
-      "beds": 4,
-      "baths": 1,
-      "sqft": 1904,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Flint",
-      "state": "MI",
-      "zip": "48532",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/1199-e-mt-morris-unit-d-mt-morris-unit-d-mount-morris-mi/63t3scm354yge",
-      "source": "homes.com",
-      "title": "1199 E Mt Morris Unit D Mt Morris Unit D, Mount Morris, MI 48458",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-11T06:04:54.885658+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": null,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 715,
-      "units": null,
-      "property_type": "multifamily",
-      "town": "Mount Morris",
-      "state": "MI",
-      "zip": "48458",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
       "url": "https://www.redfin.com/PA/Reading/743-Bingaman-St-19602/home/38187354",
       "source": "redfin.com",
       "title": "743 Bingaman St, Reading, PA 19602 | MLS# PABK2076748 | Redfin",
@@ -16209,7 +17194,7 @@
       ],
       "first_seen": "2026-12-10T03:30:54.770115+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16224,7 +17209,9 @@
       "state": "PA",
       "zip": "19602",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/1037-Cotton-St-19602/home/38208034",
@@ -16235,7 +17222,7 @@
       ],
       "first_seen": "2026-12-10T03:30:54.770115+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16250,7 +17237,9 @@
       "state": "PA",
       "zip": "19602",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/1429-Cotton-St-19602/home/38245336",
@@ -16261,7 +17250,7 @@
       ],
       "first_seen": "2026-12-10T03:30:54.770115+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16276,7 +17265,9 @@
       "state": "PA",
       "zip": "19602",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/833-Green-St-19601/home/38211125",
@@ -16287,7 +17278,7 @@
       ],
       "first_seen": "2026-12-10T03:30:54.770115+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16302,7 +17293,9 @@
       "state": "PA",
       "zip": "19601",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/837-Locust-St-19604/home/38216974",
@@ -16313,7 +17306,7 @@
       ],
       "first_seen": "2026-12-10T03:30:54.770115+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16328,7 +17321,9 @@
       "state": "PA",
       "zip": "19604",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/PA/Reading/100-Logan-Ave-19609/home/206109978",
@@ -16339,7 +17334,7 @@
       ],
       "first_seen": "2026-12-10T03:30:54.770115+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -16354,7 +17349,9 @@
       "state": "PA",
       "zip": "19609",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/1995-oak-st-salem-oh/f1s9gwk6d13t7",
@@ -19644,12 +20641,12 @@
         "bedminster"
       ],
       "first_seen": "2026-12-06T20:51:20.364282+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 1999980,
       "beds": 8,
       "baths": 6,
@@ -19660,37 +20657,7 @@
       "state": "NJ",
       "zip": "08204",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.homes.com/property/16-kent-place-north-plainfield-nj/y6j1jpe3mx8m3",
-      "source": "homes.com",
-      "title": "16 Kent Place, North Plainfield, NJ 07063",
-      "markets": [
-        "bedminster"
-      ],
-      "first_seen": "2026-12-06T20:51:20.364282+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
-      "price": 450000,
-      "beds": 4,
-      "baths": 2,
-      "sqft": null,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "North Plainfield",
-      "state": "NJ",
-      "zip": "07063",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/9-ridge-rd-bloomingdale-nj/qq0clkcq88bwp",
@@ -19700,12 +20667,12 @@
         "bedminster"
       ],
       "first_seen": "2026-12-06T20:51:20.364282+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 599900,
       "beds": 4,
       "baths": 1.5,
@@ -19716,9 +20683,33 @@
       "state": "NJ",
       "zip": "07403",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/16-kent-place-north-plainfield-nj/y6j1jpe3mx8m3",
+      "source": "homes.com",
+      "title": "16 Kent Place, North Plainfield, NJ 07063",
+      "markets": [
+        "bedminster"
+      ],
+      "first_seen": "2026-12-06T20:51:20.364282+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 450000,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "North Plainfield",
+      "state": "NJ",
+      "zip": "07063",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/18-mountain-view-ct-hamburg-nj/0grx4fsk65mg1",
@@ -19728,12 +20719,12 @@
         "bedminster"
       ],
       "first_seen": "2026-12-06T20:51:20.364282+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 425000,
       "beds": 3,
       "baths": 2.5,
@@ -19744,9 +20735,7 @@
       "state": "NJ",
       "zip": "07419",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Bangor/2269-Pennsylvania-Ave-18013/home/201000794",
@@ -19756,12 +20745,12 @@
         "easton"
       ],
       "first_seen": "2026-12-06T20:51:20.364282+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": null,
       "beds": 15,
       "baths": 4,
@@ -19772,9 +20761,7 @@
       "state": "PA",
       "zip": "18013",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Easton/112-N-13th-St-18042/home/59196968",
@@ -19784,12 +20771,12 @@
         "easton"
       ],
       "first_seen": "2026-12-06T20:51:20.364282+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 345000,
       "beds": 4,
       "baths": 2,
@@ -19800,9 +20787,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/MS/Jackson/150-Sewanee-Dr-39209/home/118373544",
@@ -21962,6 +22947,33 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/409-s-aurora-st-ithaca-ny/8j5lmdksdl798",
+      "source": "homes.com",
+      "title": "409 S Aurora St, Ithaca, NY 14850",
+      "markets": [
+        "college-ithaca",
+        "college-binghamton"
+      ],
+      "first_seen": "2026-12-05T20:49:35.441098+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 775000,
+      "beds": 11,
+      "baths": 5,
+      "sqft": 1187,
+      "units": null,
+      "property_type": "multifamily",
+      "town": "Ithaca",
+      "state": "NY",
+      "zip": "14850",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.redfin.com/NJ/Somerville/34-N-Richards-Ave-08876/home/37970350",
       "source": "redfin.com",
       "title": "34 N Richards Ave, Somerville, NJ 08876 | MLS# 4055733 | Redfin",
@@ -21970,7 +22982,7 @@
       ],
       "first_seen": "2026-12-05T20:49:35.441098+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -21985,7 +22997,9 @@
       "state": "NJ",
       "zip": "08876",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/Manville/333-Harrison-Ave-08835/home/37926824",
@@ -21996,7 +23010,7 @@
       ],
       "first_seen": "2026-12-05T20:49:35.441098+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -22011,7 +23025,9 @@
       "state": "NJ",
       "zip": "08835",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/Hampton/16-Musconetcong-River-Rd-08827/home/36563424",
@@ -22022,7 +23038,7 @@
       ],
       "first_seen": "2026-12-05T20:49:35.441098+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -22037,7 +23053,9 @@
       "state": "NJ",
       "zip": "08827",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/Hampton/4-Robin-Hill-Rd-08827/home/205468773",
@@ -22048,7 +23066,7 @@
       ],
       "first_seen": "2026-12-05T20:49:35.441098+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -22063,7 +23081,9 @@
       "state": "NJ",
       "zip": "08827",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/147-beach-ln-dingmans-ferry-pa/emkz3teyy6xel",
@@ -22074,7 +23094,7 @@
       ],
       "first_seen": "2026-12-05T20:49:35.441098+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING $20K PRICE DROP",
@@ -22089,7 +23109,9 @@
       "state": "PA",
       "zip": "18328",
       "condition_evidence": "Move-In Ready",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/904-mill-dr-savannah-ga/2p9gmhh6yzwe4",
@@ -22311,34 +23333,6 @@
       "town": "Springfield",
       "state": "MO",
       "zip": "65810",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/409-s-aurora-st-ithaca-ny/8j5lmdksdl798",
-      "source": "homes.com",
-      "title": "409 S Aurora St, Ithaca, NY 14850",
-      "markets": [
-        "binghamton"
-      ],
-      "first_seen": "2026-12-05T20:49:35.441098+00:00",
-      "last_seen": "2026-12-13T04:50:01.221133+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-13T04:50:01.221133+00:00",
-      "price": 775000,
-      "beds": 11,
-      "baths": 5,
-      "sqft": 1187,
-      "units": null,
-      "property_type": "multifamily",
-      "town": "Ithaca",
-      "state": "NY",
-      "zip": "14850",
       "condition_evidence": null,
       "seller_finance_evidence": null,
       "search_excluded": false,
@@ -24362,6 +25356,136 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/9483-s-reese-rd-birch-run-mi/7kcbx48k9dzhq",
+      "source": "homes.com",
+      "title": "9483 S Reese Rd, Birch Run, MI 48415",
+      "markets": [
+        "affordable-flint"
+      ],
+      "first_seen": "2026-12-04T21:07:22.134648+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 99900,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 988,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Birch Run",
+      "state": "MI",
+      "zip": "48415",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/IN/South-Bend/1649-N-Adams-St-46628/home/138776301",
+      "source": "redfin.com",
+      "title": "1649 N Adams St, South Bend, IN 46628 | MLS# 202542922 | Redfin",
+      "markets": [
+        "affordable-south-bend"
+      ],
+      "first_seen": "2026-12-04T21:07:22.134648+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 79000,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1020,
+      "units": null,
+      "property_type": null,
+      "town": "South Bend",
+      "state": "IN",
+      "zip": "46628",
+      "condition_evidence": null,
+      "seller_finance_evidence": "land contract"
+    },
+    {
+      "url": "https://www.redfin.com/IN/South-Bend/1212-California-Ave-46628/home/138696962",
+      "source": "redfin.com",
+      "title": "1212 California Ave, South Bend, IN 46628 | MLS# 202641568 | Redfin",
+      "markets": [
+        "affordable-south-bend"
+      ],
+      "first_seen": "2026-12-04T21:07:22.134648+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 75000,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1056,
+      "units": null,
+      "property_type": null,
+      "town": "South Bend",
+      "state": "IN",
+      "zip": "46628",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/IN/South-Bend/1919-S-Carlisle-St-46613/home/138865369",
+      "source": "redfin.com",
+      "title": "1919 S Carlisle St, South Bend, IN 46613 | MLS# 838190 | Redfin",
+      "markets": [
+        "affordable-south-bend"
+      ],
+      "first_seen": "2026-12-04T21:07:22.134648+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 82900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1105,
+      "units": null,
+      "property_type": null,
+      "town": "South Bend",
+      "state": "IN",
+      "zip": "46613",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/IN/South-Bend/1419-Marine-St-46613/home/138925772",
+      "source": "redfin.com",
+      "title": "1419 Marine St, South Bend, IN 46613 | MLS# 202618889 | Redfin",
+      "markets": [
+        "affordable-south-bend"
+      ],
+      "first_seen": "2026-12-04T21:07:22.134648+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 74900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 864,
+      "units": null,
+      "property_type": null,
+      "town": "South Bend",
+      "state": "IN",
+      "zip": "46613",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/334-county-route-57a-phoenix-ny/xeqnezqwk44zv",
       "source": "homes.com",
       "title": "334 County Route 57a, Phoenix, NY 13135",
@@ -24370,7 +25494,7 @@
       ],
       "first_seen": "2026-12-04T21:07:22.134648+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -24385,7 +25509,9 @@
       "state": "NY",
       "zip": "13135",
       "condition_evidence": "fully renovated",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2213-asquith-ave-sw-marietta-ga/k4yyed9j4e8m7",
@@ -24495,34 +25621,6 @@
       "town": "Terre Haute",
       "state": "IN",
       "zip": "47803",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/9483-s-reese-rd-birch-run-mi/7kcbx48k9dzhq",
-      "source": "homes.com",
-      "title": "9483 S Reese Rd, Birch Run, MI 48415",
-      "markets": [
-        "affordable-flint"
-      ],
-      "first_seen": "2026-12-04T21:07:22.134648+00:00",
-      "last_seen": "2026-12-11T06:04:54.885658+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-11T06:04:54.885658+00:00",
-      "price": 99900,
-      "beds": 3,
-      "baths": 1,
-      "sqft": 988,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Birch Run",
-      "state": "MI",
-      "zip": "48415",
       "condition_evidence": null,
       "seller_finance_evidence": null,
       "search_excluded": false,
@@ -25113,36 +26211,8 @@
       "zip": "46614",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.redfin.com/IN/South-Bend/1919-S-Carlisle-St-46613/home/138865369",
-      "source": "redfin.com",
-      "title": "1919 S Carlisle St, South Bend, IN 46613 | MLS# 838190 | Redfin",
-      "markets": [
-        "affordable-south-bend"
-      ],
-      "first_seen": "2026-12-04T21:07:22.134648+00:00",
-      "last_seen": "2026-12-04T21:07:22.134648+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-04T21:07:22.134648+00:00",
-      "price": 82900,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 1105,
-      "units": null,
-      "property_type": null,
-      "town": "South Bend",
-      "state": "IN",
-      "zip": "46613",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/IN/South-Bend/1910-Johnson-St-46628/home/138999838",
@@ -25169,64 +26239,8 @@
       "zip": "46628",
       "condition_evidence": "move-in ready",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.redfin.com/IN/South-Bend/1212-California-Ave-46628/home/138696962",
-      "source": "redfin.com",
-      "title": "1212 California Ave, South Bend, IN 46628 | MLS# 202641568 | Redfin",
-      "markets": [
-        "affordable-south-bend"
-      ],
-      "first_seen": "2026-12-04T21:07:22.134648+00:00",
-      "last_seen": "2026-12-04T21:07:22.134648+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-04T21:07:22.134648+00:00",
-      "price": 75000,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 1056,
-      "units": null,
-      "property_type": null,
-      "town": "South Bend",
-      "state": "IN",
-      "zip": "46628",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.redfin.com/IN/South-Bend/1419-Marine-St-46613/home/138925772",
-      "source": "redfin.com",
-      "title": "1419 Marine St, South Bend, IN 46613 | MLS# 202618889 | Redfin",
-      "markets": [
-        "affordable-south-bend"
-      ],
-      "first_seen": "2026-12-04T21:07:22.134648+00:00",
-      "last_seen": "2026-12-04T21:07:22.134648+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-04T21:07:22.134648+00:00",
-      "price": 74900,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 864,
-      "units": null,
-      "property_type": null,
-      "town": "South Bend",
-      "state": "IN",
-      "zip": "46613",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/IN/South-Bend/235-N-Edison-Ave-46619/home/138891445",
@@ -25253,36 +26267,8 @@
       "zip": "46619",
       "condition_evidence": "turn-key",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.redfin.com/IN/South-Bend/1649-N-Adams-St-46628/home/138776301",
-      "source": "redfin.com",
-      "title": "1649 N Adams St, South Bend, IN 46628 | MLS# 202542922 | Redfin",
-      "markets": [
-        "affordable-south-bend"
-      ],
-      "first_seen": "2026-12-04T21:07:22.134648+00:00",
-      "last_seen": "2026-12-04T21:07:22.134648+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-04T21:07:22.134648+00:00",
-      "price": 79000,
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1020,
-      "units": null,
-      "property_type": null,
-      "town": "South Bend",
-      "state": "IN",
-      "zip": "46628",
-      "condition_evidence": null,
-      "seller_finance_evidence": "land contract",
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/IN/South-Bend/1338-Obrien-St-46628/home/139162393",
@@ -25309,8 +26295,8 @@
       "zip": "46628",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/IN/South-Bend/1144-E-Bowman-St-46613/home/139189544",
@@ -25337,8 +26323,8 @@
       "zip": "46613",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/812-w-powers-st-muncie-in/cwp4wpyyplqtj",
@@ -25677,6 +26663,112 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/23199-stewart-ave-warren-mi/sj57jy2rne5qr",
+      "source": "homes.com",
+      "title": "23199 Stewart Ave, Warren, MI 48089",
+      "markets": [
+        "affordable-flint",
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-03T15:15:51.869318+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 109900,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 750,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Warren",
+      "state": "MI",
+      "zip": "48089",
+      "condition_evidence": "Move-In Ready",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/7073-n-linden-rd-mount-morris-mi/t9k2rzdqxjm91",
+      "source": "homes.com",
+      "title": "7073 N Linden Rd, Mount Morris, MI 48458",
+      "markets": [
+        "affordable-flint",
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-03T15:15:51.869318+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 100000,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1076,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Mount Morris",
+      "state": "MI",
+      "zip": "48458",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/6300-canyon-st-grosse-pointe-mi/xp6fcvzd0qsdp",
+      "source": "homes.com",
+      "title": "6300 Canyon St, Grosse Pointe, MI 48236",
+      "markets": [
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-03T15:15:51.869318+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 89900,
+      "beds": 2,
+      "baths": 1.5,
+      "sqft": 1482,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Grosse Pointe",
+      "state": "MI",
+      "zip": "48236",
+      "condition_evidence": null,
+      "seller_finance_evidence": "land contract"
+    },
+    {
+      "url": "https://www.homes.com/property/3528-henderson-lake-rd-prescott-mi/06nx1cnmvpqk7",
+      "source": "homes.com",
+      "title": "3528 Henderson Lake Rd, Prescott, MI 48756 | Homes.com",
+      "markets": [
+        "affordable-battle-creek"
+      ],
+      "first_seen": "2026-12-03T15:15:51.869318+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 144900,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1551,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "Prescott",
+      "state": "MI",
+      "zip": "48756",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/83-rich-st-buffalo-ny/2jnkxewcsdms7",
       "source": "homes.com",
       "title": "83 Rich St, Buffalo, NY 14211",
@@ -25685,7 +26777,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -25700,7 +26792,9 @@
       "state": "NY",
       "zip": "14211",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/25-Lorenzo-St-14611/home/92811186",
@@ -25711,7 +26805,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -25726,7 +26820,9 @@
       "state": "NY",
       "zip": "14611",
       "condition_evidence": "fully renovated",
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/131-Edgemont-Rd-14620/home/72547026",
@@ -25737,7 +26833,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Off market jun 2014 for $115K",
@@ -25752,7 +26848,9 @@
       "state": "NY",
       "zip": "14620",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/24-Bloss-St-14608/home/79405154",
@@ -25763,7 +26861,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -25778,7 +26876,9 @@
       "state": "NY",
       "zip": "14608",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/192-Marwood-Rd-14612/home/72507693",
@@ -25789,7 +26889,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Off market oct 2017 for $78K",
@@ -25804,7 +26904,9 @@
       "state": "NY",
       "zip": "14612",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/635-Wilkins-St-14621/home/72500646",
@@ -25815,7 +26917,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -25830,7 +26932,9 @@
       "state": "NY",
       "zip": "14621",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NY/Rochester/632-Bennington-Dr-14616/home/79273109",
@@ -25841,7 +26945,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -25856,7 +26960,9 @@
       "state": "NY",
       "zip": "14616",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/2125-mcbride-ave-utica-ny/vbxg08cxffp9p",
@@ -25867,7 +26973,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -25882,7 +26988,9 @@
       "state": "NY",
       "zip": "13502",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/193-leicestershire-rd-rochester-ny/k7rccryct8nhg",
@@ -25893,7 +27001,7 @@
       ],
       "first_seen": "2026-12-03T15:15:51.869318+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -25908,60 +27016,6 @@
       "state": "NY",
       "zip": "14621",
       "condition_evidence": null,
-      "seller_finance_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/6300-canyon-st-grosse-pointe-mi/xp6fcvzd0qsdp",
-      "source": "homes.com",
-      "title": "6300 Canyon St, Grosse Pointe, MI 48236",
-      "markets": [
-        "affordable-lansing"
-      ],
-      "first_seen": "2026-12-03T15:15:51.869318+00:00",
-      "last_seen": "2026-12-12T06:04:28.474255+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-12T06:04:28.474255+00:00",
-      "price": 89900,
-      "beds": 2,
-      "baths": 1.5,
-      "sqft": 1482,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Grosse Pointe",
-      "state": "MI",
-      "zip": "48236",
-      "condition_evidence": null,
-      "seller_finance_evidence": "land contract",
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/23199-stewart-ave-warren-mi/sj57jy2rne5qr",
-      "source": "homes.com",
-      "title": "23199 Stewart Ave, Warren, MI 48089",
-      "markets": [
-        "affordable-lansing"
-      ],
-      "first_seen": "2026-12-03T15:15:51.869318+00:00",
-      "last_seen": "2026-12-12T06:04:28.474255+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-12T06:04:28.474255+00:00",
-      "price": 109900,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 750,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Warren",
-      "state": "MI",
-      "zip": "48089",
-      "condition_evidence": "Move-In Ready",
       "seller_finance_evidence": null,
       "search_excluded": false,
       "not_searched_this_run": true
@@ -25991,8 +27045,8 @@
       "zip": "48911",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/1508-briarwood-dr-lansing-mi/4e0fvfh0wd8q5",
@@ -26019,8 +27073,8 @@
       "zip": "48917",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/3711-meadowview-ln-traverse-city-mi/rngj0xbqtvmbe",
@@ -26047,64 +27101,8 @@
       "zip": "49684",
       "condition_evidence": "move-in ready",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/3528-henderson-lake-rd-prescott-mi/06nx1cnmvpqk7",
-      "source": "homes.com",
-      "title": "3528 Henderson Lake Rd, Prescott, MI 48756 | Homes.com",
-      "markets": [
-        "affordable-lansing"
-      ],
-      "first_seen": "2026-12-03T15:15:51.869318+00:00",
-      "last_seen": "2026-12-12T06:04:28.474255+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-12T06:04:28.474255+00:00",
-      "price": 144900,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1551,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Prescott",
-      "state": "MI",
-      "zip": "48756",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/7073-n-linden-rd-mount-morris-mi/t9k2rzdqxjm91",
-      "source": "homes.com",
-      "title": "7073 N Linden Rd, Mount Morris, MI 48458",
-      "markets": [
-        "affordable-lansing"
-      ],
-      "first_seen": "2026-12-03T15:15:51.869318+00:00",
-      "last_seen": "2026-12-12T06:04:28.474255+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-12T06:04:28.474255+00:00",
-      "price": 100000,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1076,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "Mount Morris",
-      "state": "MI",
-      "zip": "48458",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/120-northridge-dr-danielsville-ga-unit-7/kc5v49tl52498",
@@ -27655,12 +28653,12 @@
         "easton"
       ],
       "first_seen": "2026-12-02T11:13:51.234713+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 610000,
       "beds": 7,
       "baths": 4,
@@ -27671,9 +28669,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/1112-w-4th-st-erie-pa/et94xh7kdgt8k",
@@ -29165,15 +30161,15 @@
       "source": "homes.com",
       "title": "4322 Annapolis Ave, Dayton, OH 45416",
       "markets": [
-        "affordable-syracuse"
+        "affordable-battle-creek"
       ],
       "first_seen": "2026-12-01T02:59:21.674153+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
       "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 115000,
       "beds": 2,
       "baths": 1,
@@ -31707,6 +32703,58 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/439-w-park-ave-state-college-pa/pvy11kv0zp0b1",
+      "source": "homes.com",
+      "title": "439 W Park Ave, State College, PA 16803",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 875000,
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 2282,
+      "units": 1,
+      "property_type": "single-family",
+      "town": "State College",
+      "state": "PA",
+      "zip": "16803",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/246-magnolia-ln-state-college-pa/ntqyw38z8jqlq",
+      "source": "homes.com",
+      "title": "246 Magnolia Ln, State College, PA 16803 | Homes.com",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-11-28T20:29:40.847597+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 429990,
+      "beds": 3,
+      "baths": 3.5,
+      "sqft": 2477,
+      "units": null,
+      "property_type": null,
+      "town": "State College",
+      "state": "PA",
+      "zip": "16803",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/19543-e-1st-place-tulsa-ok/0w4d387trnjed",
       "source": "homes.com",
       "title": "19543 E 1st Place, Tulsa, OK 74108",
@@ -31959,90 +33007,6 @@
       "not_searched_this_run": false
     },
     {
-      "url": "https://www.homes.com/property/439-w-park-ave-state-college-pa/pvy11kv0zp0b1",
-      "source": "homes.com",
-      "title": "439 W Park Ave, State College, PA 16803",
-      "markets": [
-        "college-lewisburg"
-      ],
-      "first_seen": "2026-11-28T20:29:40.847597+00:00",
-      "last_seen": "2026-12-03T15:15:51.869318+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-03T15:15:51.869318+00:00",
-      "price": 875000,
-      "beds": 3,
-      "baths": 2.5,
-      "sqft": 2282,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "State College",
-      "state": "PA",
-      "zip": "16803",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/246-magnolia-ln-state-college-pa/ntqyw38z8jqlq",
-      "source": "homes.com",
-      "title": "246 Magnolia Ln, State College, PA 16803 | Homes.com",
-      "markets": [
-        "college-lewisburg"
-      ],
-      "first_seen": "2026-11-28T20:29:40.847597+00:00",
-      "last_seen": "2026-12-03T15:15:51.869318+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-03T15:15:51.869318+00:00",
-      "price": 429990,
-      "beds": 3,
-      "baths": 3.5,
-      "sqft": 2477,
-      "units": null,
-      "property_type": null,
-      "town": "State College",
-      "state": "PA",
-      "zip": "16803",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.redfin.com/PA/Easton/123-N-2nd-St-18042/home/59197140",
-      "source": "redfin.com",
-      "title": "123 N 2nd St, Easton, PA 18042 | MLS# 779175 | Redfin",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-11-28T20:29:40.847597+00:00",
-      "last_seen": "2026-11-28T20:29:40.847597+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
-      "price": null,
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "units": 19,
-      "property_type": "multifamily",
-      "town": "Easton",
-      "state": "PA",
-      "zip": "18042",
-      "condition_evidence": "turnkey",
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
       "url": "https://www.homes.com/property/223-brink-rd-saylorsburg-pa/v0f1w10le30nq?l=0v6c5tz0tywtd%2F",
       "source": "homes.com",
       "title": "223 Brink Rd, Saylorsburg, PA 18353",
@@ -32051,7 +33015,7 @@
       ],
       "first_seen": "2026-11-27T21:34:42.152912+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
@@ -32066,7 +33030,9 @@
       "state": "PA",
       "zip": "18353",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/KS/Wichita/1127-S-Minnesota-Dr-67211/home/121730600",
@@ -32272,12 +33238,12 @@
         "bedminster"
       ],
       "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 1195000,
       "beds": 5,
       "baths": 4.5,
@@ -32288,9 +33254,7 @@
       "state": "NJ",
       "zip": "07869",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Easton/506-W-Berwick-St-18042/home/76756500",
@@ -32300,12 +33264,12 @@
         "easton"
       ],
       "first_seen": "2026-11-26T21:51:27.504701+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 850000,
       "beds": 8,
       "baths": 4,
@@ -32316,9 +33280,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": "fully renovated",
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/856-858-degraw-ave-newark-nj/3qeyb6nhjz7yw",
@@ -32513,8 +33475,8 @@
       "zip": "46940",
       "condition_evidence": "Move in ready",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/60685-locust-rd-south-bend-in/6t732qvcdwh23?l=nc4feslpmww4t",
@@ -32541,8 +33503,8 @@
       "zip": "46614",
       "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/2504-winfield-ave-indianapolis-in/n1jnlhrk3t6fh",
@@ -32569,8 +33531,8 @@
       "zip": "46222",
       "condition_evidence": "move in ready",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/308-s-main-st-bicknell-in/rgd2gzrznktxg",
@@ -32597,8 +33559,8 @@
       "zip": "47512",
       "condition_evidence": "move-in ready",
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.redfin.com/IN/Muncie/2309-S-Mulberry-St-47302/home/121945928",
@@ -33044,34 +34006,6 @@
       "state": "IN",
       "zip": "46324",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.homes.com/property/803-n-18th-st-west-memphis-ar/kxkmx2tr9cxb9",
-      "source": "homes.com",
-      "title": "803 N 18th St, West Memphis, AR 72301 | Homes.com",
-      "markets": [
-        "affordable-tulsa"
-      ],
-      "first_seen": "2026-11-26T21:09:24.451646+00:00",
-      "last_seen": "2026-11-28T20:29:40.847597+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-11-28T20:29:40.847597+00:00",
-      "price": 99500,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 816,
-      "units": 1,
-      "property_type": "single-family",
-      "town": "West Memphis",
-      "state": "AR",
-      "zip": "72301",
-      "condition_evidence": "move-in ready",
       "seller_finance_evidence": null,
       "search_excluded": true,
       "not_searched_this_run": false
@@ -34568,15 +35502,15 @@
       "source": "homes.com",
       "title": "770 Oneida Heights, Huntingdon, PA 16652",
       "markets": [
-        "college-lewisburg"
+        "college-state-college"
       ],
       "first_seen": "2026-11-22T11:10:13.622490+00:00",
-      "last_seen": "2026-12-03T15:15:51.869318+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "sold",
       "status_basis": "Exa indexed text",
       "status_evidence": "SOLD SEP 3, 2024",
-      "facts_observed_at": "2026-12-03T15:15:51.869318+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 300000,
       "beds": 10,
       "baths": 6,
@@ -34587,9 +35521,7 @@
       "state": "PA",
       "zip": "16652",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Bloomsburg/227229-Mary-Ave-17815/home/120048673",
@@ -35300,7 +36232,7 @@
       ],
       "first_seen": "2026-11-22T10:21:19.011861+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -35315,7 +36247,9 @@
       "state": "NY",
       "zip": "13208",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/115-sharon-rd-syracuse-ny/mmjgtmrjj45bd",
@@ -35326,7 +36260,7 @@
       ],
       "first_seen": "2026-11-22T10:21:19.011861+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -35341,7 +36275,9 @@
       "state": "NY",
       "zip": "13209",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/100-boulevard-st-syracuse-ny/ydvn1elmx22kd?l=rxjkllbbjczn1",
@@ -35352,7 +36288,7 @@
       ],
       "first_seen": "2026-11-22T10:21:19.011861+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "sold",
       "status_basis": "Exa indexed text",
       "status_evidence": "Recently Sold",
@@ -35367,7 +36303,9 @@
       "state": "NY",
       "zip": "13211",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.homes.com/property/214-salt-springs-st-fayetteville-ny/cv13wtsvzb31y",
@@ -35378,7 +36316,7 @@
       ],
       "first_seen": "2026-11-22T10:21:19.011861+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -35393,7 +36331,9 @@
       "state": "NY",
       "zip": "13066",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/Williamstown/2442-S-Black-Horse-Pike-08094/home/36437885",
@@ -36327,12 +37267,12 @@
         "easton"
       ],
       "first_seen": "2026-11-18T20:51:07.082130+00:00",
-      "last_seen": "2026-12-16T12:37:19.394426+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-16T12:37:19.394426+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 245000,
       "beds": 4,
       "baths": 2,
@@ -36343,9 +37283,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": "Owner financing",
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": "Owner financing"
     },
     {
       "url": "https://www.redfin.com/OH/Cleveland-Heights/13421-Cedar-Rd-44118/home/71003186",
@@ -36490,6 +37428,32 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.redfin.com/PA/Easton/1434-Butler-St-18042/home/59197220",
+      "source": "redfin.com",
+      "title": "1434 Butler St, Easton, PA 18042 | MLS# 780709 | Redfin",
+      "markets": [
+        "easton"
+      ],
+      "first_seen": "2026-11-12T20:20:04.454730+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 299900,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2160,
+      "units": null,
+      "property_type": null,
+      "town": "Easton",
+      "state": "PA",
+      "zip": "18042",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.redfin.com/PA/Easton/1110-Bushkill-St-18042/home/59198028",
       "source": "redfin.com",
       "title": "1110 Bushkill St, Easton, PA 18042 | MLS# 785814 | Redfin",
@@ -36546,34 +37510,6 @@
       "not_searched_this_run": true
     },
     {
-      "url": "https://www.redfin.com/PA/Easton/1434-Butler-St-18042/home/59197220",
-      "source": "redfin.com",
-      "title": "1434 Butler St, Easton, PA 18042 | MLS# 780709 | Redfin",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-11-12T20:20:04.454730+00:00",
-      "last_seen": "2026-12-02T11:13:51.234713+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-02T11:13:51.234713+00:00",
-      "price": 299900,
-      "beds": 3,
-      "baths": 2,
-      "sqft": 2160,
-      "units": null,
-      "property_type": null,
-      "town": "Easton",
-      "state": "PA",
-      "zip": "18042",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
       "url": "https://www.homes.com/property/2866-harts-run-rd-allison-park-pa/rsg56m53pwm3d",
       "source": "homes.com",
       "title": "2866 Harts Run Rd, Allison Park, PA 15101",
@@ -36606,15 +37542,15 @@
       "source": "homes.com",
       "title": "600, 650, 656 Airport Dr, Mifflintown, PA 17059",
       "markets": [
-        "easton"
+        "college-state-college"
       ],
       "first_seen": "2026-11-11T19:49:13.508525+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
       "observed_this_run": true,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 3750000,
       "beds": 3,
       "baths": 3,
@@ -36636,7 +37572,7 @@
       ],
       "first_seen": "2026-11-11T19:49:13.508525+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "unknown",
       "status_basis": "No explicit current status found",
       "status_evidence": null,
@@ -36651,7 +37587,9 @@
       "state": "PA",
       "zip": "18470",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/126-aurora-blvd-matthews-nc/65g9lq4s4vz55",
@@ -36885,12 +37823,12 @@
         "easton"
       ],
       "first_seen": "2026-11-10T19:57:07.816252+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 497000,
       "beds": 4,
       "baths": 2,
@@ -36901,9 +37839,7 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.homes.com/property/267-bierys-bridge-rd-bethlehem-pa/03w8qhf28hr83",
@@ -37018,6 +37954,58 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/2-n-2nd-st-coplay-pa/v3dbjmmw5w35y",
+      "source": "homes.com",
+      "title": "2 N 2nd St, Coplay, PA 18037 | Homes.com",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-27T16:49:40.150973+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": null,
+      "beds": 6,
+      "baths": 2,
+      "sqft": 2400,
+      "units": 2,
+      "property_type": "multifamily",
+      "town": "Coplay",
+      "state": "PA",
+      "zip": "18037",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/23-n-perry-st-johnstown-ny/mzt5mjvnhrwje",
+      "source": "homes.com",
+      "title": "23 N Perry St, Johnstown, NY 12095",
+      "markets": [
+        "college-binghamton"
+      ],
+      "first_seen": "2026-10-27T16:49:40.150973+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 224000,
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2568,
+      "units": 2,
+      "property_type": "multifamily",
+      "town": "Johnstown",
+      "state": "NY",
+      "zip": "12095",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/683-ferry-st-easton-pa/97gcdkexg6gdz",
       "source": "homes.com",
       "title": "683 Ferry St, Easton, PA 18042",
@@ -37026,7 +38014,7 @@
       ],
       "first_seen": "2026-10-27T16:49:40.150973+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -37041,7 +38029,9 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/722-northampton-st-easton-pa/11hl121d4j5tp",
@@ -37052,7 +38042,7 @@
       ],
       "first_seen": "2026-10-27T16:49:40.150973+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "sold",
       "status_basis": "Exa indexed text",
       "status_evidence": "SOLD MAR 5, 2025",
@@ -37067,33 +38057,9 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/2-n-2nd-st-coplay-pa/v3dbjmmw5w35y",
-      "source": "homes.com",
-      "title": "2 N 2nd St, Coplay, PA 18037 | Homes.com",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-10-27T16:49:40.150973+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
-      "price": null,
-      "beds": 6,
-      "baths": 2,
-      "sqft": 2400,
-      "units": 2,
-      "property_type": "multifamily",
-      "town": "Coplay",
-      "state": "PA",
-      "zip": "18037",
-      "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/4150-marion-place-emmaus-pa/ptb78cwxsys7g",
@@ -37104,7 +38070,7 @@
       ],
       "first_seen": "2026-10-27T16:49:40.150973+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "NOT LISTED FOR SALE",
@@ -37119,35 +38085,9 @@
       "state": "PA",
       "zip": "18049",
       "condition_evidence": null,
-      "seller_finance_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/23-n-perry-st-johnstown-ny/mzt5mjvnhrwje",
-      "source": "homes.com",
-      "title": "23 N Perry St, Johnstown, NY 12095",
-      "markets": [
-        "maryland-cecil"
-      ],
-      "first_seen": "2026-10-27T16:49:40.150973+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
-      "price": 224000,
-      "beds": 4,
-      "baths": 2,
-      "sqft": 2568,
-      "units": 2,
-      "property_type": "multifamily",
-      "town": "Johnstown",
-      "state": "NY",
-      "zip": "12095",
-      "condition_evidence": null,
       "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "search_excluded": true,
+      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/5493-thomas-st-maple-heights-oh/ke6fdm2ylp8ce",
@@ -37291,6 +38231,32 @@
       "not_searched_this_run": true
     },
     {
+      "url": "https://www.homes.com/property/429-rohrerstown-rd-lancaster-pa/4pnh80x14sfwg",
+      "source": "homes.com",
+      "title": "429 Rohrerstown Rd, Lancaster, PA 17603",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-26T17:34:55.665527+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 399900,
+      "beds": 4,
+      "baths": 2,
+      "sqft": 4400,
+      "units": 2,
+      "property_type": "multifamily",
+      "town": "Lancaster",
+      "state": "PA",
+      "zip": "17603",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/201-e-goepp-st-bethlehem-pa-unit-first-floor/em1c9w66khl7p",
       "source": "homes.com",
       "title": "201 E Goepp St Unit first floor, Bethlehem, PA 18018",
@@ -37403,36 +38369,6 @@
       "not_searched_this_run": true
     },
     {
-      "url": "https://www.homes.com/property/429-rohrerstown-rd-lancaster-pa/4pnh80x14sfwg",
-      "source": "homes.com",
-      "title": "429 Rohrerstown Rd, Lancaster, PA 17603",
-      "markets": [
-        "easton",
-        "college-slippery-rock",
-        "college-lewisburg"
-      ],
-      "first_seen": "2026-10-26T17:34:55.665527+00:00",
-      "last_seen": "2026-12-03T15:15:51.869318+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-03T15:15:51.869318+00:00",
-      "price": 399900,
-      "beds": 4,
-      "baths": 2,
-      "sqft": 4400,
-      "units": 2,
-      "property_type": "multifamily",
-      "town": "Lancaster",
-      "state": "PA",
-      "zip": "17603",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
       "url": "https://www.redfin.com/NJ/Bound-Brook/51-W-2nd-St-08805/home/37720096",
       "source": "redfin.com",
       "title": "51 W 2nd St, Bound Brook, NJ 08805 | MLS# 4051728 | Redfin",
@@ -37461,19 +38397,98 @@
       "not_searched_this_run": false
     },
     {
+      "url": "https://www.homes.com/property/9-old-farm-rd-bedminster-nj/qztbbf3fh9x9v",
+      "source": "homes.com",
+      "title": "9 Old Farm Rd, Bedminster, NJ 07921",
+      "markets": [
+        "bedminster"
+      ],
+      "first_seen": "2026-10-25T07:29:00.256983+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 1540000,
+      "beds": 4,
+      "baths": 5,
+      "sqft": 5090,
+      "units": null,
+      "property_type": null,
+      "town": "Bedminster",
+      "state": "NJ",
+      "zip": "07921",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/6-william-st-montclair-nj/sd9x6v4brhjdx",
+      "source": "homes.com",
+      "title": "6 William St, Montclair, NJ 07042",
+      "markets": [
+        "bedminster"
+      ],
+      "first_seen": "2026-10-25T07:29:00.256983+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "Not Available",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 739000,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "units": 2,
+      "property_type": "multifamily",
+      "town": "Montclair",
+      "state": "NJ",
+      "zip": "07042",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/17-lincoln-ave-dover-nj-unit-19/0nw7pd5t7tsgb",
+      "source": "homes.com",
+      "title": "17 Lincoln Ave Unit 19, Dover, NJ 07801",
+      "markets": [
+        "bedminster"
+      ],
+      "first_seen": "2026-10-25T07:29:00.256983+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 10367,
+      "beds": 6,
+      "baths": 4,
+      "sqft": 2808,
+      "units": 2,
+      "property_type": "multifamily",
+      "town": "Dover",
+      "state": "NJ",
+      "zip": "07801",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
+    },
+    {
       "url": "https://www.homes.com/property/922-2nd-street-pike-southampton-pa/p5dcgyz6hgr98",
       "source": "homes.com",
       "title": "922 2nd Street Pike, Southampton, PA 18966",
       "markets": [
-        "easton"
+        "maryland-eastern-shore",
+        "college-state-college"
       ],
       "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
       "observed_this_run": true,
       "listing_status": "pending",
       "status_basis": "Exa indexed text",
       "status_evidence": "PENDING",
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 699900,
       "beds": 2,
       "baths": 1,
@@ -37485,90 +38500,6 @@
       "zip": "18966",
       "condition_evidence": null,
       "seller_finance_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/9-old-farm-rd-bedminster-nj/qztbbf3fh9x9v",
-      "source": "homes.com",
-      "title": "9 Old Farm Rd, Bedminster, NJ 07921",
-      "markets": [
-        "bedminster"
-      ],
-      "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
-      "price": 1540000,
-      "beds": 4,
-      "baths": 5,
-      "sqft": 5090,
-      "units": null,
-      "property_type": null,
-      "town": "Bedminster",
-      "state": "NJ",
-      "zip": "07921",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.homes.com/property/6-william-st-montclair-nj/sd9x6v4brhjdx",
-      "source": "homes.com",
-      "title": "6 William St, Montclair, NJ 07042",
-      "markets": [
-        "bedminster"
-      ],
-      "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
-      "price": 739000,
-      "beds": 4,
-      "baths": 2,
-      "sqft": null,
-      "units": 2,
-      "property_type": "multifamily",
-      "town": "Montclair",
-      "state": "NJ",
-      "zip": "07042",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
-    },
-    {
-      "url": "https://www.homes.com/property/17-lincoln-ave-dover-nj-unit-19/0nw7pd5t7tsgb",
-      "source": "homes.com",
-      "title": "17 Lincoln Ave Unit 19, Dover, NJ 07801",
-      "markets": [
-        "bedminster"
-      ],
-      "first_seen": "2026-10-25T07:29:00.256983+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
-      "price": 10367,
-      "beds": 6,
-      "baths": 4,
-      "sqft": 2808,
-      "units": 2,
-      "property_type": "multifamily",
-      "town": "Dover",
-      "state": "NJ",
-      "zip": "07801",
-      "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
     },
     {
       "url": "https://www.homes.com/property/721-n-detroit-ave-toledo-oh/c2x0q0g6hbybw",
@@ -37859,7 +38790,7 @@
       ],
       "first_seen": "2026-10-25T07:06:26.885578+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -37874,7 +38805,9 @@
       "state": "NJ",
       "zip": "08805",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NJ/South-Bound-Brook/240-Cedar-St-08880/home/37981354",
@@ -37885,7 +38818,7 @@
       ],
       "first_seen": "2026-10-25T07:06:26.885578+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -37900,7 +38833,9 @@
       "state": "NJ",
       "zip": "08880",
       "condition_evidence": null,
-      "seller_finance_evidence": null
+      "seller_finance_evidence": null,
+      "search_excluded": false,
+      "not_searched_this_run": true
     },
     {
       "url": "https://www.redfin.com/NC/Durham/311-Lyric-St-27701/home/43524863",
@@ -38162,12 +39097,12 @@
         "bedminster"
       ],
       "first_seen": "2026-10-25T06:33:44.355056+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "off_market",
       "status_basis": "Exa indexed text",
       "status_evidence": "Not Available",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 859000,
       "beds": 4,
       "baths": 4,
@@ -38178,9 +39113,7 @@
       "state": "NJ",
       "zip": "07071",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/PA/Easton/833-Walnut-Ave-18042/home/59195540",
@@ -38190,12 +39123,12 @@
         "easton"
       ],
       "first_seen": "2026-10-25T06:33:44.355056+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
       "price": 259900,
       "beds": 3,
       "baths": 2,
@@ -38206,9 +39139,85 @@
       "state": "PA",
       "zip": "18042",
       "condition_evidence": null,
-      "seller_finance_evidence": null,
-      "search_excluded": false,
-      "not_searched_this_run": true
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/400-prospect-ave-asbury-park-nj/k4xdjv83tmy83",
+      "source": "homes.com",
+      "title": "400 Prospect Ave, Asbury Park, NJ 07712 | Homes.com",
+      "markets": [
+        "bedminster"
+      ],
+      "first_seen": "2026-10-25T06:07:06.000135+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "off_market",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "NOT LISTED FOR SALE",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 550000,
+      "beds": 7,
+      "baths": 4,
+      "sqft": 1000,
+      "units": 4,
+      "property_type": "multifamily",
+      "town": "Asbury Park",
+      "state": "NJ",
+      "zip": "07712",
+      "condition_evidence": "Recently renovated",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.redfin.com/PA/Easton/1337-Washington-St-18042/home/73691347",
+      "source": "redfin.com",
+      "title": "1337 Washington St, Easton, PA 18042 | MLS# 781633 | Redfin",
+      "markets": [
+        "easton"
+      ],
+      "first_seen": "2026-10-25T06:07:06.000135+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "active",
+      "status_basis": "Exa indexed text",
+      "status_evidence": "For sale",
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 530000,
+      "beds": 6,
+      "baths": 3.5,
+      "sqft": 3778,
+      "units": 4,
+      "property_type": "fourplex",
+      "town": "Easton",
+      "state": "PA",
+      "zip": "18042",
+      "condition_evidence": "Turnkey",
+      "seller_finance_evidence": null
+    },
+    {
+      "url": "https://www.homes.com/property/491-prospect-rd-warminster-pa/wdykehl7648b2",
+      "source": "homes.com",
+      "title": "491 Prospect Rd, Warminster, PA 18974",
+      "markets": [
+        "college-state-college"
+      ],
+      "first_seen": "2026-10-25T06:07:06.000135+00:00",
+      "last_seen": "2026-12-20T12:37:34.623820+00:00",
+      "observed_this_run": true,
+      "listing_status": "unknown",
+      "status_basis": "No explicit current status found",
+      "status_evidence": null,
+      "facts_observed_at": "2026-12-20T12:37:34.623820+00:00",
+      "price": 1150000,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 2184,
+      "units": 4,
+      "property_type": "multifamily",
+      "town": "Warminster",
+      "state": "PA",
+      "zip": "18974",
+      "condition_evidence": null,
+      "seller_finance_evidence": null
     },
     {
       "url": "https://www.redfin.com/NJ/Raritan/89-W-Somerset-St-08869/home/37967661",
@@ -38219,7 +39228,7 @@
       ],
       "first_seen": "2026-10-25T06:07:06.000135+00:00",
       "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
+      "observed_this_run": false,
       "listing_status": "active",
       "status_basis": "Exa indexed text",
       "status_evidence": "For sale",
@@ -38234,89 +39243,9 @@
       "state": "NJ",
       "zip": "08869",
       "condition_evidence": null,
-      "seller_finance_evidence": null
-    },
-    {
-      "url": "https://www.homes.com/property/491-prospect-rd-warminster-pa/wdykehl7648b2",
-      "source": "homes.com",
-      "title": "491 Prospect Rd, Warminster, PA 18974",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-10-25T06:07:06.000135+00:00",
-      "last_seen": "2026-12-19T12:35:43.213166+00:00",
-      "observed_this_run": true,
-      "listing_status": "unknown",
-      "status_basis": "No explicit current status found",
-      "status_evidence": null,
-      "facts_observed_at": "2026-12-19T12:35:43.213166+00:00",
-      "price": 1150000,
-      "beds": 2,
-      "baths": 1,
-      "sqft": 2184,
-      "units": 4,
-      "property_type": "multifamily",
-      "town": "Warminster",
-      "state": "PA",
-      "zip": "18974",
-      "condition_evidence": null,
-      "seller_finance_evidence": null
-    },
-    {
-      "url": "https://www.redfin.com/PA/Easton/1337-Washington-St-18042/home/73691347",
-      "source": "redfin.com",
-      "title": "1337 Washington St, Easton, PA 18042 | MLS# 781633 | Redfin",
-      "markets": [
-        "easton"
-      ],
-      "first_seen": "2026-10-25T06:07:06.000135+00:00",
-      "last_seen": "2026-12-18T12:37:48.634533+00:00",
-      "observed_this_run": false,
-      "listing_status": "active",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "For sale",
-      "facts_observed_at": "2026-12-18T12:37:48.634533+00:00",
-      "price": 530000,
-      "beds": 6,
-      "baths": 3.5,
-      "sqft": 3778,
-      "units": 4,
-      "property_type": "fourplex",
-      "town": "Easton",
-      "state": "PA",
-      "zip": "18042",
-      "condition_evidence": "Turnkey",
       "seller_finance_evidence": null,
       "search_excluded": false,
       "not_searched_this_run": true
-    },
-    {
-      "url": "https://www.homes.com/property/400-prospect-ave-asbury-park-nj/k4xdjv83tmy83",
-      "source": "homes.com",
-      "title": "400 Prospect Ave, Asbury Park, NJ 07712 | Homes.com",
-      "markets": [
-        "bedminster"
-      ],
-      "first_seen": "2026-10-25T06:07:06.000135+00:00",
-      "last_seen": "2026-12-16T12:37:19.394426+00:00",
-      "observed_this_run": false,
-      "listing_status": "off_market",
-      "status_basis": "Exa indexed text",
-      "status_evidence": "NOT LISTED FOR SALE",
-      "facts_observed_at": "2026-12-16T12:37:19.394426+00:00",
-      "price": 550000,
-      "beds": 7,
-      "baths": 4,
-      "sqft": 1000,
-      "units": 4,
-      "property_type": "multifamily",
-      "town": "Asbury Park",
-      "state": "NJ",
-      "zip": "07712",
-      "condition_evidence": "Recently renovated",
-      "seller_finance_evidence": null,
-      "search_excluded": true,
-      "not_searched_this_run": false
     }
   ]
 }
